@@ -1,0 +1,2 @@
+# lexa-parts
+Components library
