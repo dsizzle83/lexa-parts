@@ -14,6 +14,636 @@
   },
   "libraries": [
     {
+      "name": "CAP 0201",
+      "table": "CAP_0201",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "LCSC",
+          "name": "LCSC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MPN_Check",
+          "name": "MPN_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_Check",
+          "name": "ALT_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CAP 0402",
+      "table": "CAP_0402",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "LCSC",
+          "name": "LCSC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MPN_Check",
+          "name": "MPN_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_Check",
+          "name": "ALT_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CAP 0603",
+      "table": "CAP_0603",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "LCSC",
+          "name": "LCSC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MPN_Check",
+          "name": "MPN_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_Check",
+          "name": "ALT_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CAP 0805",
+      "table": "CAP_0805",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "LCSC",
+          "name": "LCSC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MPN_Check",
+          "name": "MPN_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_Check",
+          "name": "ALT_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CAP 1206",
+      "table": "CAP_1206",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "LCSC",
+          "name": "LCSC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MPN_Check",
+          "name": "MPN_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_Check",
+          "name": "ALT_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CAP 1210",
+      "table": "CAP_1210",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "LCSC",
+          "name": "LCSC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MPN_Check",
+          "name": "MPN_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_Check",
+          "name": "ALT_Check",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
       "name": "RES 0201",
       "table": "RES_0201",
       "key": "Part ID",

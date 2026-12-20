@@ -1,6 +1,11 @@
 """Build lexa-parts.sqlite from the CSV files in database/.
 
-Each database/<Table>.csv becomes a table named <Table>; every column is TEXT.
+Each table is built from:
+  database/<Table>.csv         generated rows (rewritten by the gen_*.py scripts)
+  database/<Table>.extra.csv   hand-added rows (never touched by a generator), optional
+Both must have the same columns. Every column is TEXT; "Part ID" is the key and must be
+unique across both files.
+
 The CSVs are the source of truth (tracked in git); the .sqlite is a build output.
 
 Usage:  python tools/build_db.py
@@ -9,6 +14,7 @@ import csv
 import os
 import sqlite3
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,44 +24,64 @@ TMP = OUT.with_suffix(".sqlite.tmp")
 KEY = "Part ID"
 
 
-def load_table(conn, path):
-    table = path.stem
+def read_csv(path):
     with path.open(newline="", encoding="utf-8-sig") as f:
         reader = csv.reader(f)
         header = next(reader)
-        rows = [r for r in reader if any(c.strip() for c in r)]
+        rows = [(n, r) for n, r in enumerate(reader, start=2) if any(c.strip() for c in r)]
+    return header, rows
 
-    if KEY not in header:
-        sys.exit(f"{path.name}: missing '{KEY}' column")
-    k = header.index(KEY)
-    seen = set()
-    for n, r in enumerate(rows, start=2):
-        if len(r) != len(header):
-            sys.exit(f"{path.name} line {n}: {len(r)} columns, expected {len(header)}")
-        if not r[k].strip():
-            sys.exit(f"{path.name} line {n}: empty '{KEY}'")
-        if r[k] in seen:
-            sys.exit(f"{path.name} line {n}: duplicate '{KEY}' {r[k]!r}")
-        seen.add(r[k])
+
+def load_table(conn, table, paths):
+    header = None
+    rows, seen = [], {}
+    for path in paths:
+        h, file_rows = read_csv(path)
+        if header is None:
+            header = h
+            if KEY not in header:
+                sys.exit(f"{path.name}: missing '{KEY}' column")
+        elif h != header:
+            sys.exit(f"{path.name}: columns differ from {paths[0].name}")
+        k = header.index(KEY)
+        for n, r in file_rows:
+            where = f"{path.name} line {n}"
+            if len(r) != len(header):
+                sys.exit(f"{where}: {len(r)} columns, expected {len(header)}")
+            if not r[k].strip():
+                sys.exit(f"{where}: empty '{KEY}'")
+            if r[k] in seen:
+                sys.exit(f"{where}: duplicate '{KEY}' {r[k]!r} (first in {seen[r[k]]})")
+            seen[r[k]] = where
+            rows.append(r)
 
     cols = ", ".join(f'"{c}" TEXT' for c in header)
     conn.execute(f'CREATE TABLE "{table}" ({cols}, PRIMARY KEY ("{KEY}"))')
     marks = ", ".join("?" for _ in header)
     conn.executemany(f'INSERT INTO "{table}" VALUES ({marks})', rows)
-    return table, len(rows)
+    return len(rows)
 
 
 def main():
-    csvs = sorted(CSV_DIR.glob("*.csv"))
-    if not csvs:
+    tables = defaultdict(list)
+    for p in sorted(CSV_DIR.glob("*.csv")):
+        tables[p.name.split(".")[0]].append(p)
+    if not tables:
         sys.exit(f"no CSV files in {CSV_DIR}")
+    for table, paths in tables.items():
+        # generated file first, so its header is the reference
+        paths.sort(key=lambda p: p.name.count("."))
+        if paths[0].name != f"{table}.csv":
+            sys.exit(f"{paths[0].name} has no matching {table}.csv")
+
     if TMP.exists():
         TMP.unlink()
     conn = sqlite3.connect(TMP)
     try:
-        for p in csvs:
-            table, n = load_table(conn, p)
-            print(f"{table}: {n} parts")
+        for table, paths in tables.items():
+            n = load_table(conn, table, paths)
+            extra = " (incl. extras)" if len(paths) > 1 else ""
+            print(f"{table}: {n} parts{extra}")
         conn.commit()
     finally:
         conn.close()

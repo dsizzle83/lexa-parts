@@ -2,36 +2,50 @@
 
 Personal KiCad component library with BOM-ready metadata.
 
+| Library | Parts | Primary | Alternate |
+|---|---|---|---|
+| `RES 0201` to `RES 1210` | 4,800 (E24+E96, 0R to 10M) | Yageo RC 1% | Stackpole RMCF 1% |
+| `CAP 0201` to `CAP 1210` | 2,844 (C0G, X5R, X7R) | Yageo CC | Samsung CL / Murata GRM / others |
+
 ## Layout
-- `Lexa_Parts.kicad_dbl` KiCad database library config: which tables are exposed and which fields are shown
-- `database/`    one CSV per table (`RES_0603.csv`, ...). **These are the source of truth.**
-- `tools/gen_resistors.py` generates the resistor tables (see below)
+- `Lexa_Parts.kicad_dbl` KiCad database library config (written by `tools/gen_dbl.py`)
+- `database/<TABLE>.csv` generated rows, one table per family and case. **Do not hand-edit.**
+- `database/<TABLE>.extra.csv` hand-added rows for that table (kept when tables are regenerated)
+- `tools/gen_resistors.py`, `tools/gen_capacitors.py` generate the tables from a JLCPCB catalog snapshot
+- `tools/gen_dbl.py` writes the `.kicad_dbl` (libraries and visible fields)
 - `tools/build_db.py` builds `lexa-parts.sqlite` from the CSVs (the .sqlite is not tracked)
-- `symbols/`     `.kicad_sym` files for parts that need their own symbol (ICs, connectors)
-- `footprints/`  `.pretty` folders of `.kicad_mod` files
-- `3dmodels/`    `.step` models referenced by footprints
-- `docs/`        conventions (see `docs/part-conventions.md`)
+- `tools/catalog.py` looks parts up in the catalog snapshot
+- `tools/add_part.py` adds one hand-added part, with duplicate checks
+- `claude-skill/lexa-parts/SKILL.md` the Claude Code skill for adding parts
+- `symbols/`, `footprints/`, `3dmodels/` for parts that need their own symbol or footprint
+- `docs/part-conventions.md` naming and field rules
 
 ## How the database library works
-Generic parts (resistors, capacitors, ...) are rows in a CSV, not separate symbols. Each row
-points at an existing symbol (e.g. `Device:R_US`) and footprint, and carries the BOM fields
-(MFG, MPN, alternates, ratings). Placing a part from the `Lexa_Parts` library in KiCad copies
-all of those fields onto the schematic symbol.
+Generic parts are rows in a CSV, not separate symbols. Each row points at a stock KiCad symbol
+(`Device:R_US`, `Device:C`) and footprint, and carries the BOM fields (MFG, MPN, LCSC,
+alternates, ratings). Placing a part from `Lexa_Parts` copies those fields onto the schematic.
 
 ## Setup (once per machine)
 1. Clone this repo.
 2. Run `python tools/build_db.py` to create `lexa-parts.sqlite`.
 3. Install the SQLite3 ODBC driver (http://www.ch-werner.de/sqliteodbc/) if it is not already present.
 4. In KiCad: Preferences > Manage Symbol Libraries, add `Lexa_Parts.kicad_dbl` with **Library Format = Database**.
+5. Optional: copy `claude-skill/lexa-parts` to `~/.claude/skills/` for the Claude Code skill.
 
-## Regenerating the resistor tables
-`python tools/gen_resistors.py <path-to-jlcpcb.db>` rewrites `database/RES_*.csv` from a JLCPCB
-catalog snapshot (Konnect's `download_jlcpcb_database` creates one), then run `build_db.py`.
+## Regenerating tables
+```
+python tools/gen_resistors.py <path-to-jlcpcb.db>
+python tools/gen_capacitors.py <path-to-jlcpcb.db>
+python tools/gen_dbl.py
+python tools/build_db.py
+```
+The catalog is the SQLite file Konnect's `download_jlcpcb_database` creates.
 
-## Adding a part
-1. Add a row to the right CSV in `database/` (follow `docs/part-conventions.md`).
-2. Run `python tools/build_db.py`. Close KiCad first if it reports the database is locked.
-3. Commit the CSV.
-
-Placed parts do not update automatically when a row changes; use
-Tools > Update Symbols from Library in the schematic editor.
+## Adding a single part
+```
+python tools/catalog.py mpn <MPN>
+python tools/add_part.py <TABLE> "Part ID=..." "MPN=..." ...
+python tools/build_db.py
+```
+Close KiCad first if `build_db.py` reports the database is locked. Placed parts do not update
+automatically when a row changes; use Tools > Update Symbols from Library in the schematic editor.
