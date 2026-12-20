@@ -99,7 +99,7 @@ Footprint, Datasheet, Keywords, Exclude_BOM, Exclude_Board, Notes`
 | Class | Class columns | Value (shown on schematic) | Part ID example |
 |---|---|---|---|
 | THERM | Type, Beta, Tolerance, Power | `10K` (+Case shown) | `THERM NTC 10K 1% B3380 0402` |
-| POT | Type, Tolerance, Power | `10K` (+Case shown) | `POT TRIM 10K 25% 0.1W TC33X` |
+| POT | Type, Tolerance, Power | `10K` (+Case shown) | `POT TRIM 10K 25% 0.15W TC33X` |
 | IND | Tolerance, Isat, Irms, DCR | `4.7uH` (+Case shown) | `IND 4.7uH 20% 2.5A 4020` |
 | FB | Type, Current, DCR | `600R@100MHz` (+Case shown) | `FB 600R@100MHz 1.3A 0603`, `FB CMC 1K@100MHz 1.5A 3225` |
 | XFMR | Type, Ratio, Isolation | `1:1.1` | `XFMR 1:1.1 PUSH-PULL 750315371` |

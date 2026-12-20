@@ -56,12 +56,13 @@ def load_table(conn, table, paths):
             rows.append(r)
 
     # Exclude_* columns feed KiCad's exclude_from_bom/board, which must be numeric 0/1.
+    k = header.index(KEY)
     flags = [i for i, c in enumerate(header) if c.startswith("Exclude_")]
     for r in rows:
         for i in flags:
             v = r[i].strip() or "0"
             if v not in ("0", "1"):
-                sys.exit(f"{table}: {header[i]} must be 0, 1 or empty, got {r[i]!r} in {r[0]!r}")
+                sys.exit(f"{table}: {header[i]} must be 0, 1 or empty, got {r[i]!r} in {r[k]!r}")
             r[i] = int(v)
     cols = ", ".join(f'"{c}" {"INTEGER" if i in flags else "TEXT"}' for i, c in enumerate(header))
     conn.execute(f'CREATE TABLE "{table}" ({cols}, PRIMARY KEY ("{KEY}"))')

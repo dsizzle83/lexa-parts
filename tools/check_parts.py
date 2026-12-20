@@ -83,10 +83,15 @@ def symbol_pins(ref):
     node = syms.get(name)
     if node is None:
         return None
-    for child in node:  # derived symbol: pins come from the parent
-        if isinstance(child, list) and child[:1] == ["extends"]:
-            node = syms.get(child[1])
+    seen = set()
+    while True:  # derived symbol (possibly several levels): pins come from the root parent
+        parent = next((c[1] for c in node if isinstance(c, list) and c[:1] == ["extends"]), None)
+        if parent is None:
             break
+        if parent in seen or parent not in syms:
+            return None
+        seen.add(parent)
+        node = syms[parent]
     pins = []
 
     def walk(n):
@@ -94,7 +99,10 @@ def symbol_pins(ref):
             if isinstance(ch, list):
                 if ch[:1] == ["pin"]:
                     num = next((x[1] for x in ch if isinstance(x, list) and x[:1] == ["number"]), None)
-                    pins.append(num)
+                    if num and num.startswith("[") and num.endswith("]"):
+                        pins.extend(x.strip() for x in num[1:-1].split(","))  # stacked pins
+                    elif num:
+                        pins.append(num)
                 else:
                     walk(ch)
     walk(node)
@@ -125,6 +133,11 @@ def main():
         with p.open(newline="", encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
                 where = f"{p.name}: {r['Part ID']}"
+                if not r["Symbol"]:
+                    errors.append(f"{where}: no Symbol")
+                    continue
+                if not r["Footprint"] and r.get("Exclude_Board") != "1":
+                    errors.append(f"{where}: no Footprint (allowed only with Exclude_Board=1)")
                 pairs.setdefault((r["Symbol"], r["Footprint"]), []).append(where)
                 ds = r.get("Datasheet", "").lower()
                 if "lcsc" in ds or "jlcpcb" in ds:
@@ -134,8 +147,12 @@ def main():
                         errors.append(f"{where}: {col} must be 0/1, got {r[col]!r}")
     for (sym, fp), used in sorted(pairs.items()):
         first = f"{used[0]}" + (f" (+{len(used) - 1} more)" if len(used) > 1 else "")
-        pins = symbol_pins(sym) if sym else None
-        pads = footprint_pads(fp) if fp else None
+        pins = symbol_pins(sym)
+        if not fp:  # board-excluded part with no footprint: only the symbol must exist
+            if pins is None:
+                errors.append(f"{first}: symbol {sym!r} not found")
+            continue
+        pads = footprint_pads(fp)
         if pins is None:
             errors.append(f"{first}: symbol {sym!r} not found")
         if pads is None:

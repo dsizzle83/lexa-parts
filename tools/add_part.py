@@ -52,6 +52,10 @@ def main():
         return
 
     table, rest = args[0], args[1:]
+    # exact (case-sensitive) table name only: Windows would otherwise open RES_0603.csv for
+    # "res_0603" and the generated-table check below would miss it
+    if table not in {p.stem for p in generated_tables()}:
+        sys.exit(f"no table {table!r}; see --tables")
     gen = DB / f"{table}.csv"
     extra = DB / f"{table}.extra.csv"
     header, gen_rows = read(gen)
@@ -61,7 +65,8 @@ def main():
     if rest[:1] == ["--json"]:
         if len(rest) < 2:
             sys.exit("--json needs a file path")
-        row = json.loads(Path(rest[1]).read_text(encoding="utf-8"))
+        raw = json.loads(Path(rest[1]).read_text(encoding="utf-8"))
+        row = {str(k).strip(): "" if v is None else str(v).strip() for k, v in raw.items()}
     else:
         row = {}
         for kv in rest:
@@ -73,6 +78,9 @@ def main():
     unknown = [k for k in row if k not in header]
     if unknown:
         sys.exit(f"unknown column(s) for {table}: {unknown}; columns are {header}")
+    for col in ("Exclude_BOM", "Exclude_Board"):
+        if row.get(col, "") not in ("", "0", "1"):
+            sys.exit(f"{col} must be 0, 1 or empty, got {row[col]!r}")
     if not row.get(KEY):
         sys.exit(f"'{KEY}' is required")
     if not row.get("MPN") and row.get("Exclude_BOM") != "1":
@@ -84,7 +92,7 @@ def main():
     if extra_header is not None and extra_header != header:
         sys.exit(f"{extra.name} columns differ from {gen.name} (the generator changed its columns). "
                  f"Update {extra.name}'s header and rows to match before adding parts.")
-    if any(r[KEY] == row[KEY] for r in gen_rows + extra_rows):
+    if any(r[KEY].strip().casefold() == row[KEY].casefold() for r in gen_rows + extra_rows):
         sys.exit(f"{table} already has Part ID {row[KEY]!r}")
 
     mpn = row.get("MPN", "")
@@ -92,10 +100,11 @@ def main():
         _, rows = read(p)
         for r in rows:
             for col, val in r.items():
-                if val == mpn and (col == "MPN" or col.startswith("ALT_MPN")):
+                if (col == "MPN" or col.startswith("ALT_MPN")) and \
+                        (val or "").strip().casefold() == mpn.casefold():
                     sys.exit(f"MPN {mpn} is already in {p.name} as {col} of {r[KEY]!r}")
 
-    new_file = not extra.exists()
+    new_file = not extra.exists() or extra.stat().st_size == 0
     with extra.open("a", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=header)
         if new_file:

@@ -1,4 +1,4 @@
 Part ID,Description,Value,Type,VR,IF,VF,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
-DIODE SW 100V 0.3A SOD-123,DIODE SWITCHING 100V 300MA 4NS SOD-123,1N4148W,Switching,100V,300mA,1.25V@150mA,SOD-123,Diodes Incorporated,1N4148W-7-F,Vishay,1N4148W-HE3-08,Device:D,Diode_SMD:D_SOD-123,,D diode switching signal small-signal 1N4148,0,0,
-DIODE SCHOTTKY 40V 1A SMA,DIODE SCHOTTKY 40V 1A SMA DO-214AC,SS14,Schottky,40V,1A,0.5V@1A,SMA,Vishay,SS14-E3/61T,MDD,SS14,Device:D_Schottky,Diode_SMD:D_SMA,,D diode schottky rectifier SS14,0,0,
+DIODE SW 100V 0.3A SOD-123,DIODE SWITCHING 100V 300MA 4NS SOD-123,1N4148W,Switching,100V,300mA,1.25V@150mA,SOD-123,Diodes Incorporated,1N4148W-7-F,Vishay,1N4148W-HE3-08,Device:D,Diode_SMD:D_SOD-123,,D diode switching signal small-signal 1N4148,0,0,"Alt Vishay 1N4148W-HE3-08 is lower spec: IF(AV) 150mA, 75V"
+DIODE SCHOTTKY 40V 1A SMA,DIODE SCHOTTKY 40V 1A SMA DO-214AC,SS14,Schottky,40V,1A,0.5V@1A,SMA,Vishay,SS14-E3/61T,MDD,SS14,Device:D_Schottky,Diode_SMD:D_SMA,,D diode schottky rectifier SS14,0,0,Alt MDD SS14 VF is 0.55V@1A (slightly higher)
 DIODE ZENER 5.1V 5% 0.5W SOD-123,DIODE ZENER 5.1V 5% 500MW SOD-123,MMSZ5231B,Zener,5.1V,,,SOD-123,Diodes Incorporated,MMSZ5231B-7-F,onsemi,MMSZ5231BT1G,Device:D_Zener,Diode_SMD:D_SOD-123,,D diode zener regulator clamp 5.1V,0,0,
