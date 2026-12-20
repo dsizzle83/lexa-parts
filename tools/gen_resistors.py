@@ -113,8 +113,18 @@ def parse_catalog_ohms(desc):
     m = re.search(r"(?<![\d.])(\d+(?:\.\d+)?)\s*([kKmM]?)Ω", desc)
     if not m:
         return None
-    mult = {"": 1, "k": 1e3, "K": 1e3, "m": 1e6, "M": 1e6}[m.group(2)]
+    # lowercase m is milli (mΩ), uppercase M is mega
+    mult = {"": 1, "k": 1e3, "K": 1e3, "m": 1e-3, "M": 1e6}[m.group(2)]
     return round(float(m.group(1)) * mult * 1000)
+
+
+DISTRIBUTOR_HOSTS = ("lcsc.com", "jlcpcb.com")
+
+
+def clean_datasheet(url):
+    """Keep only manufacturer datasheet links: distributor-hosted (LCSC/JLCPCB) URLs are dropped."""
+    host = re.sub(r"^https?://([^/]+).*", r"\1", url or "").lower()
+    return "" if any(host == h or host.endswith("." + h) for h in DISTRIBUTOR_HOSTS) else (url or "")
 
 
 def parse_voltage(desc):
@@ -132,7 +142,8 @@ def main():
     def lookup(mpn):
         return db.execute(
             "select LCSC, Description, Datasheet, Stock from components "
-            "where MFR_Part = ? order by Stock desc limit 1", (mpn,)).fetchone()
+            "where MFR_Part = ? order by (Description <> '') desc, Stock desc limit 1",
+            (mpn,)).fetchone()
 
     report = []
     OUT_DIR.mkdir(exist_ok=True)
@@ -202,7 +213,7 @@ def main():
                 "ALT_Check": stamp if s_hit else "pattern",
                 "Symbol": "Device:R_US",
                 "Footprint": FOOTPRINT.format(c=case, m=METRIC[case]),
-                "Datasheet": y_hit[2] if y_hit else "",
+                "Datasheet": clean_datasheet(y_hit[2]) if y_hit else "",
                 "Keywords": f"R res resistor {case} {val}",
             })
         # Fill blank voltages with the voltage the catalog gives for this case size.

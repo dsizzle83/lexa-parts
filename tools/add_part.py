@@ -52,6 +52,8 @@ def main():
         sys.exit(f"no table {table!r}; see --tables")
 
     if rest[:1] == ["--json"]:
+        if len(rest) < 2:
+            sys.exit("--json needs a file path")
         row = json.loads(Path(rest[1]).read_text(encoding="utf-8"))
     else:
         row = {}
@@ -68,7 +70,10 @@ def main():
         if not row.get(need):
             sys.exit(f"'{need}' is required")
 
-    _, extra_rows = read(extra)
+    extra_header, extra_rows = read(extra)
+    if extra_header is not None and extra_header != header:
+        sys.exit(f"{extra.name} columns differ from {gen.name} (the generator changed its columns). "
+                 f"Update {extra.name}'s header and rows to match before adding parts.")
     if any(r[KEY] == row[KEY] for r in gen_rows + extra_rows):
         sys.exit(f"{table} already has Part ID {row[KEY]!r}")
 

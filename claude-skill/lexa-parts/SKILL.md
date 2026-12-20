@@ -37,12 +37,18 @@ date with `catalog.py info`; refresh through Konnect if it is old, and ask befor
 2. **Look for it first.** Search the table CSVs (generated and extra) for the MPN and for the
    Part ID it would get. If it is there, tell the user its Part ID and library; add nothing.
 3. **Get the facts from the catalog**, not memory: `python tools/catalog.py mpn <MPN>`. Take
-   value, tolerance, voltage, power, dielectric, LCSC number and datasheet from the listing.
+   value, tolerance, voltage, power, dielectric and the LCSC number (library record only) from
+   the listing. **Datasheet:** only a manufacturer URL, or leave it blank. Never use the
+   catalog's lcsc.com / jlcpcb.com datasheet links: the user does not want distributor links
+   on parts.
    If the MPN is not in the catalog, say so; write `MPN_Check=unverified` and only proceed if
    the user confirms the specs (from a datasheet they trust).
 4. **Find an alternate** from a different maker with the same specs:
-   `python tools/catalog.py search <case> <value> <voltage> <dielectric/tolerance>`. Prefer an
-   exact match; otherwise an equal-or-better drop-in (same value and case, rating >=,
+   `python tools/catalog.py search <case> <value> <voltage> <dielectric/tolerance>`.
+   Search in the **catalog's** notation, not the library's: `3.3kΩ`, `4.7Ω`, `0Ω`, `100nF`,
+   `±1%` (a search for `4.7R` or `0R` finds nothing). Searches are substring matches, so
+   `3.3k` also hits `33.3kΩ`: read every hit's description and package before using it.
+   Prefer an exact match; otherwise an equal-or-better drop-in (same value and case, rating >=,
    tolerance <=), noted as `(higher spec)` in `ALT_Check`. Never leave a passive without an
    alternate without telling the user.
 5. **Build the row** with the section's naming rules below and add it:
@@ -73,7 +79,11 @@ asks for that specific change.
 - **Columns:** Part ID, Description, Value, Tolerance, Power, Voltage, Case, MFG, MPN, LCSC,
   MPN_Check, ALT_MFG_1, ALT_MPN_1, ALT_Check, Symbol (`Device:R_US`),
   Footprint (`Resistor_SMD:R_<case>_<metric>Metric`), Datasheet, Keywords.
-- **Shown on the schematic:** Value, Tolerance, Case. Everything else hidden.
+- **Shown on the schematic:** Value, Tolerance, Case. Power, Voltage, MFG, MPN, ALT_MFG_1,
+  ALT_MPN_1 and Datasheet are hidden fields.
+- **Library records only:** LCSC, MPN_Check and ALT_Check stay in the CSVs but are **never**
+  mapped to KiCad fields: the user does not want distributor/JLCPCB data on parts or BOMs.
+  Do not add them to `tools/gen_dbl.py`.
 - **MPN_Check / ALT_Check:** `JLC <date>` (in catalog, value matches), `JLC <date> (MPN only)`
   (in catalog, listing has no value), `pattern` (built from the ordering code, not confirmed).
 - **Hand-added resistors** (other tolerances or families in these cases, e.g. 0.1% thin film,
@@ -92,7 +102,8 @@ asks for that specific change.
 - **Value notation:** pF below 1nF, nF below 1uF, then uF: `4.7pF`, `100pF`, `10nF`, `100nF`, `1uF`, `22uF`. Voltages above 999V as `1kV`.
 - **Columns:** as resistors, with Dielectric instead of Power. Symbol `Device:C`,
   footprint `Capacitor_SMD:C_<case>_<metric>Metric`.
-- **Shown on the schematic:** Value, Voltage, Dielectric, Case.
+- **Shown on the schematic:** Value, Voltage, Dielectric, Case. LCSC, MPN_Check and ALT_Check
+  are library records only, as for resistors.
 
 ## Rules
 

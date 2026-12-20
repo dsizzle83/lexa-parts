@@ -5,7 +5,11 @@ Personal KiCad component library with BOM-ready metadata.
 | Library | Parts | Primary | Alternate |
 |---|---|---|---|
 | `RES 0201` to `RES 1210` | 4,800 (E24+E96, 0R to 10M) | Yageo RC 1% | Stackpole RMCF 1% |
-| `CAP 0201` to `CAP 1210` | 2,844 (C0G, X5R, X7R) | Yageo CC | Samsung CL / Murata GRM / others |
+| `CAP 0201` to `CAP 1210` | 2,876 (C0G, X5R, X7R) | Yageo CC | Samsung CL / Murata GRM / others |
+
+Not every MPN is confirmed: the `MPN_Check` and `ALT_Check` columns in the CSVs say which were
+found in the JLCPCB catalog and which only follow the maker's part-number pattern (most
+Stackpole alternates, and Yageo 0201/1210 resistors). See `docs/part-conventions.md`.
 
 ## Layout
 - `Lexa_Parts.kicad_dbl` KiCad database library config (written by `tools/gen_dbl.py`)
@@ -22,8 +26,10 @@ Personal KiCad component library with BOM-ready metadata.
 
 ## How the database library works
 Generic parts are rows in a CSV, not separate symbols. Each row points at a stock KiCad symbol
-(`Device:R_US`, `Device:C`) and footprint, and carries the BOM fields (MFG, MPN, LCSC,
+(`Device:R_US`, `Device:C`) and footprint, and carries the BOM fields (MFG, MPN,
 alternates, ratings). Placing a part from `Lexa_Parts` copies those fields onto the schematic.
+The CSVs also hold library-only records (LCSC, MPN_Check, ALT_Check) that are deliberately
+not mapped to KiCad fields, so they never appear on a part or in a BOM.
 
 ## Setup (once per machine)
 1. Clone this repo.

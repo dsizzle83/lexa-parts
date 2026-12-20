@@ -71,13 +71,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -87,20 +80,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -176,13 +155,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -192,20 +164,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -281,13 +239,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -297,20 +248,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -386,13 +323,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -402,20 +332,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -491,13 +407,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -507,20 +416,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -596,13 +491,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -612,20 +500,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -701,13 +575,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -717,20 +584,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -806,13 +659,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -822,20 +668,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -911,13 +743,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -927,20 +752,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -1016,13 +827,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -1032,20 +836,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -1121,13 +911,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -1137,20 +920,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false
@@ -1226,13 +995,6 @@
           "show_name": false
         },
         {
-          "column": "LCSC",
-          "name": "LCSC",
-          "visible_on_add": false,
-          "visible_in_chooser": true,
-          "show_name": false
-        },
-        {
           "column": "ALT_MFG_1",
           "name": "ALT_MFG_1",
           "visible_on_add": false,
@@ -1242,20 +1004,6 @@
         {
           "column": "ALT_MPN_1",
           "name": "ALT_MPN_1",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "MPN_Check",
-          "name": "MPN_Check",
-          "visible_on_add": false,
-          "visible_in_chooser": false,
-          "show_name": false
-        },
-        {
-          "column": "ALT_Check",
-          "name": "ALT_Check",
           "visible_on_add": false,
           "visible_in_chooser": false,
           "show_name": false

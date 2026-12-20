@@ -19,9 +19,10 @@ def field(col, on_add=False, chooser=True):
     return f
 
 
-TRAILER = [field("MFG"), field("MPN"), field("LCSC"),
+# Only these columns become fields on a placed part (and so in the BOM). LCSC, MPN_Check and
+# ALT_Check stay in the CSVs as library records but are deliberately not mapped.
+TRAILER = [field("MFG"), field("MPN"),
            field("ALT_MFG_1", chooser=False), field("ALT_MPN_1", chooser=False),
-           field("MPN_Check", chooser=False), field("ALT_Check", chooser=False),
            field("Datasheet", chooser=False)]
 
 FAMILIES = {
