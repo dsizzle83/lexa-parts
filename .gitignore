@@ -3,3 +3,6 @@
 *.kicad_prl
 fp-info-cache
 ~*.lck
+
+*.sqlite
+*.sqlite.tmp

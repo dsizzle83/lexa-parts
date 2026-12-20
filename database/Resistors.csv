@@ -1,0 +1,2 @@
+Part ID,Description,Value,Tolerance,Power,Voltage,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords
+RES 3.3K 1% 1/10W 0603,RES 3.3K OHM 1% 1/10W 0603,3.3K,1%,1/10W,75V,0603,Yageo,RC0603FR-073K3L,,,Device:R_US,Resistor_SMD:R_0603_1608Metric,https://www.mouser.com/datasheet/2/447/pyu_rc_51_rohs_p-3370815.pdf,R res resistor 0603
