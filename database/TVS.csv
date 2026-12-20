@@ -1,0 +1,3 @@
+Part ID,Description,Value,Type,Channels,VRWM,VC,Power,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+TVS 5V 400W UNI SMA,TVS DIODE 5V STANDOFF 9.2V CLAMP 400W UNIDIRECTIONAL SMA,SMAJ5.0A,Unidirectional,1,5V,9.2V,400W,SMA,Vishay,SMAJ5.0A-E3/61,Littelfuse,SMAJ5.0A,Device:D_TVS,Diode_SMD:D_SMA,,TVS transient suppressor surge protection 5V,0,0,
+TVS ESD 2CH 5V USB SOT-23-6,ESD PROTECTION ARRAY 2-LINE + VBUS 5V USB SOT-23-6,USBLC6-2SC6,ESD array,2,5V,,,SOT-23-6,STMicroelectronics,USBLC6-2SC6,,,Power_Protection:USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,ESD TVS array USB protection,0,0,

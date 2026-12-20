@@ -14,6 +14,99 @@
   },
   "libraries": [
     {
+      "name": "BJT",
+      "table": "BJT",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VCEO",
+          "name": "VCEO",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "IC",
+          "name": "IC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "hFE",
+          "name": "hFE",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
       "name": "CAP 0201",
       "table": "CAP_0201",
       "key": "Part ID",
@@ -54,6 +147,27 @@
           "name": "Tolerance",
           "visible_on_add": false,
           "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
           "show_name": false
         },
         {
@@ -141,6 +255,27 @@
           "show_name": false
         },
         {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
           "column": "MFG",
           "name": "MFG",
           "visible_on_add": false,
@@ -222,6 +357,27 @@
           "name": "Tolerance",
           "visible_on_add": false,
           "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
           "show_name": false
         },
         {
@@ -309,6 +465,27 @@
           "show_name": false
         },
         {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
           "column": "MFG",
           "name": "MFG",
           "visible_on_add": false,
@@ -390,6 +567,27 @@
           "name": "Tolerance",
           "visible_on_add": false,
           "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
           "show_name": false
         },
         {
@@ -477,6 +675,27 @@
           "show_name": false
         },
         {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
           "column": "MFG",
           "name": "MFG",
           "visible_on_add": false,
@@ -515,6 +734,1190 @@
       "properties": {
         "description": "Description",
         "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CAP SMD",
+      "table": "CAP_SMD",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CAP THT",
+      "table": "CAP_THT",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Dielectric",
+          "name": "Dielectric",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ESR",
+          "name": "ESR",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Lifetime",
+          "name": "Lifetime",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "CONN",
+      "table": "CONN",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Positions",
+          "name": "Positions",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Pitch",
+          "name": "Pitch",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Mount",
+          "name": "Mount",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Mating_MPN",
+          "name": "Mating_MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "DIODE",
+      "table": "DIODE",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VR",
+          "name": "VR",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "IF",
+          "name": "IF",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VF",
+          "name": "VF",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "FB",
+      "table": "FB",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Current",
+          "name": "Current",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "DCR",
+          "name": "DCR",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "FET",
+      "table": "FET",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VDS",
+          "name": "VDS",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ID",
+          "name": "ID",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "RDS_on",
+          "name": "RDS_on",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VGS_th",
+          "name": "VGS_th",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "FUSE",
+      "table": "FUSE",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Current",
+          "name": "Current",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "IC",
+      "table": "IC",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Function",
+          "name": "Function",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Supply",
+          "name": "Supply",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Key_Spec",
+          "name": "Key_Spec",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Temp",
+          "name": "Temp",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "IND",
+      "table": "IND",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Isat",
+          "name": "Isat",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Irms",
+          "name": "Irms",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "DCR",
+          "name": "DCR",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "LED",
+      "table": "LED",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Color",
+          "name": "Color",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Wavelength",
+          "name": "Wavelength",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VF",
+          "name": "VF",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "IF",
+          "name": "IF",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "MECH",
+      "table": "MECH",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "MISC",
+      "table": "MISC",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "POT",
+      "table": "POT",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Power",
+          "name": "Power",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
       }
     },
     {
@@ -1019,6 +2422,711 @@
       "properties": {
         "description": "Description",
         "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "RES 1216",
+      "table": "RES_1216",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Power",
+          "name": "Power",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "RES AXIAL",
+      "table": "RES_AXIAL",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Power",
+          "name": "Power",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Voltage",
+          "name": "Voltage",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords"
+      }
+    },
+    {
+      "name": "RLY",
+      "table": "RLY",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Coil",
+          "name": "Coil",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Contact_Rating",
+          "name": "Contact_Rating",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "SW",
+      "table": "SW",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Rating",
+          "name": "Rating",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Mount",
+          "name": "Mount",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "THERM",
+      "table": "THERM",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Beta",
+          "name": "Beta",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Power",
+          "name": "Power",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "TVS",
+      "table": "TVS",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Channels",
+          "name": "Channels",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VRWM",
+          "name": "VRWM",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "VC",
+          "name": "VC",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Power",
+          "name": "Power",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "XFMR",
+      "table": "XFMR",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Ratio",
+          "name": "Ratio",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Isolation",
+          "name": "Isolation",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
+      }
+    },
+    {
+      "name": "XTAL",
+      "table": "XTAL",
+      "key": "Part ID",
+      "symbols": "Symbol",
+      "footprints": "Footprint",
+      "fields": [
+        {
+          "column": "Value",
+          "name": "Value",
+          "visible_on_add": true,
+          "visible_in_chooser": true,
+          "show_name": false,
+          "inherit_properties": true
+        },
+        {
+          "column": "Type",
+          "name": "Type",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Load_Cap",
+          "name": "Load_Cap",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Tolerance",
+          "name": "Tolerance",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "Case",
+          "name": "Case",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MFG",
+          "name": "MFG",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "MPN",
+          "name": "MPN",
+          "visible_on_add": false,
+          "visible_in_chooser": true,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MFG_1",
+          "name": "ALT_MFG_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "ALT_MPN_1",
+          "name": "ALT_MPN_1",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        },
+        {
+          "column": "Datasheet",
+          "name": "Datasheet",
+          "visible_on_add": false,
+          "visible_in_chooser": false,
+          "show_name": false
+        }
+      ],
+      "properties": {
+        "description": "Description",
+        "keywords": "Keywords",
+        "exclude_from_bom": "Exclude_BOM",
+        "exclude_from_board": "Exclude_Board"
       }
     }
   ]

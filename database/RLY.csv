@@ -1,0 +1,2 @@
+Part ID,Description,Value,Type,Coil,Contact_Rating,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+RLY SPDT 5V 10A SRD,RELAY SPDT 5VDC COIL 10A 250VAC THT,SRD-05VDC-SL-C,SPDT (Form C),5VDC 70R,10A 250VAC,THT,Ningbo Songle,SRD-05VDC-SL-C,,,Relay:SANYOU_SRD_Form_C,Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C,,relay SPDT form C 5V,0,0,

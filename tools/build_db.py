@@ -3,8 +3,8 @@
 Each table is built from:
   database/<Table>.csv         generated rows (rewritten by the gen_*.py scripts)
   database/<Table>.extra.csv   hand-added rows (never touched by a generator), optional
-Both must have the same columns. Every column is TEXT; "Part ID" is the key and must be
-unique across both files.
+Both must have the same columns. Every column is TEXT except Exclude_* (INTEGER 0/1, empty
+means 0); "Part ID" is the key and must be unique across both files.
 
 The CSVs are the source of truth (tracked in git); the .sqlite is a build output.
 
@@ -55,7 +55,15 @@ def load_table(conn, table, paths):
             seen[r[k]] = where
             rows.append(r)
 
-    cols = ", ".join(f'"{c}" TEXT' for c in header)
+    # Exclude_* columns feed KiCad's exclude_from_bom/board, which must be numeric 0/1.
+    flags = [i for i, c in enumerate(header) if c.startswith("Exclude_")]
+    for r in rows:
+        for i in flags:
+            v = r[i].strip() or "0"
+            if v not in ("0", "1"):
+                sys.exit(f"{table}: {header[i]} must be 0, 1 or empty, got {r[i]!r} in {r[0]!r}")
+            r[i] = int(v)
+    cols = ", ".join(f'"{c}" {"INTEGER" if i in flags else "TEXT"}' for i, c in enumerate(header))
     conn.execute(f'CREATE TABLE "{table}" ({cols}, PRIMARY KEY ("{KEY}"))')
     marks = ", ".join("?" for _ in header)
     conn.executemany(f'INSERT INTO "{table}" VALUES ({marks})', rows)

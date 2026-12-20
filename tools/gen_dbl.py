@@ -1,9 +1,11 @@
 """Write Lexa_Parts.kicad_dbl: one KiCad library per database table.
 
-Each table family (RES_, CAP_, ...) has its own field list, stating which fields are
-shown when a part is placed and which appear as chooser columns. Run after adding a
-table. Usage: python tools/gen_dbl.py
+A table belongs to a class: its name is the class (IC, CONN, ...) or the class plus "_" and a
+sub-name (RES_0603, CAP_THT, ...). Each class has its own field list, stating which fields are
+shown when a part is placed and which appear as chooser columns. Run after adding a table or
+a class. Usage: python tools/gen_dbl.py
 """
+import csv
 import json
 from pathlib import Path
 
@@ -19,19 +21,56 @@ def field(col, on_add=False, chooser=True):
     return f
 
 
-# Only these columns become fields on a placed part (and so in the BOM). LCSC, MPN_Check and
-# ALT_Check stay in the CSVs as library records but are deliberately not mapped.
+# Only these columns become fields on a placed part (and so in the BOM). LCSC, MPN_Check,
+# ALT_Check and Notes stay in the CSVs as library records but are deliberately not mapped.
 TRAILER = [field("MFG"), field("MPN"),
            field("ALT_MFG_1", chooser=False), field("ALT_MPN_1", chooser=False),
            field("Datasheet", chooser=False)]
 
-FAMILIES = {
-    # prefix: (library name prefix, fields)
-    "RES_": ("RES", [field("Value", True), field("Tolerance", True), field("Case", True),
-                     field("Power"), field("Voltage")] + TRAILER),
-    "CAP_": ("CAP", [field("Value", True), field("Voltage", True), field("Dielectric", True),
-                     field("Case", True), field("Tolerance")] + TRAILER),
+
+def fields(on_add, chooser, hidden=()):
+    """on_add: shown on the schematic when placed (and chooser columns); chooser: chooser
+    columns only; hidden: on the part but not in the chooser."""
+    return ([field(c, True) for c in on_add] + [field(c) for c in chooser]
+            + [field(c, chooser=False) for c in hidden] + TRAILER)
+
+
+# class: field list. A class is matched by exact table name or "<class>_" prefix.
+CLASSES = {
+    "RES":   fields(["Value", "Tolerance", "Case"], ["Power", "Voltage"]),
+    "CAP":   fields(["Value", "Voltage", "Dielectric", "Case"], ["Tolerance", "Type"],
+                    ["ESR", "Lifetime"]),
+    "THERM": fields(["Value", "Case"], ["Type", "Beta", "Tolerance", "Power"]),
+    "POT":   fields(["Value", "Case"], ["Type", "Tolerance", "Power"]),
+    "IND":   fields(["Value", "Case"], ["Tolerance", "Isat", "Irms", "DCR"]),
+    "FB":    fields(["Value", "Case"], ["Type", "Current", "DCR"]),
+    "XFMR":  fields(["Value"], ["Type", "Ratio", "Isolation", "Case"]),
+    "DIODE": fields(["Value"], ["Type", "VR", "IF", "VF", "Case"]),
+    "TVS":   fields(["Value"], ["Type", "Channels", "VRWM", "VC", "Power", "Case"]),
+    "LED":   fields(["Value"], ["Color", "Wavelength", "VF", "IF", "Case"]),
+    "FET":   fields(["Value"], ["Type", "VDS", "ID", "RDS_on", "VGS_th", "Case"]),
+    "BJT":   fields(["Value"], ["Type", "VCEO", "IC", "hFE", "Case"]),
+    "IC":    fields(["Value"], ["Function", "Supply", "Key_Spec", "Temp", "Case"]),
+    "XTAL":  fields(["Value"], ["Type", "Load_Cap", "Tolerance", "Case"]),
+    "CONN":  fields(["Value"], ["Type", "Positions", "Pitch", "Mount", "Case"], ["Mating_MPN"]),
+    "SW":    fields(["Value"], ["Type", "Rating", "Mount", "Case"]),
+    "RLY":   fields(["Value"], ["Type", "Coil", "Contact_Rating", "Case"]),
+    "FUSE":  fields(["Value"], ["Type", "Current", "Voltage", "Case"]),
+    "MISC":  fields(["Value"], ["Type", "Case"]),
+    "MECH":  fields(["Value"], ["Type", "Case"]),
 }
+
+# library properties taken from a column when the table has it. KiCad wants the exclude_*
+# columns numeric (0/1); build_db.py stores Exclude_* columns as INTEGER.
+PROPERTIES = {"description": "Description", "keywords": "Keywords",
+              "exclude_from_bom": "Exclude_BOM", "exclude_from_board": "Exclude_Board"}
+
+
+def class_of(table):
+    for cls in CLASSES:
+        if table == cls or table.startswith(cls + "_"):
+            return cls
+    return None
 
 
 def main():
@@ -40,18 +79,23 @@ def main():
         if p.name.count(".") != 1:
             continue  # .extra.csv files join their table
         table = p.stem
-        fam = next((k for k in FAMILIES if table.startswith(k)), None)
-        if fam is None:
-            raise SystemExit(f"{p.name}: no field list for this table family in gen_dbl.py")
-        name_prefix, fields = FAMILIES[fam]
+        cls = class_of(table)
+        if cls is None:
+            raise SystemExit(f"{p.name}: table is not a known class; add it to CLASSES in gen_dbl.py")
+        with p.open(newline="", encoding="utf-8-sig") as f:
+            header = next(csv.reader(f))
+        flds = CLASSES[cls]
+        missing = [f["column"] for f in flds if f["column"] not in header]
+        if missing:
+            raise SystemExit(f"{p.name}: columns {missing} are mapped for class {cls} but missing")
         libs.append({
-            "name": f"{name_prefix} {table[len(fam):]}",
+            "name": table.replace("_", " ", 1),
             "table": table,
             "key": "Part ID",
             "symbols": "Symbol",
             "footprints": "Footprint",
-            "fields": fields,
-            "properties": {"description": "Description", "keywords": "Keywords"},
+            "fields": flds,
+            "properties": {k: v for k, v in PROPERTIES.items() if v in header},
         })
     cfg = {
         "meta": {"version": 0},

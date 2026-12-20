@@ -1,0 +1,3 @@
+Part ID,Description,Value,Type,VDS,ID,RDS_on,VGS_th,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+FET N 30V 5.7A SOT-23,MOSFET N-CH 30V 5.7A 1.4W SOT-23,AO3400A,N-channel,30V,5.7A,48mR@2.5V,1.45V,SOT-23,Alpha & Omega,AO3400A,UMW,AO3400A,Transistor_FET:AO3400A,Package_TO_SOT_SMD:SOT-23,,Q MOSFET N-channel logic level switch,0,0,
+FET P 30V 4A SOT-23,MOSFET P-CH 30V 4A SOT-23,AO3401A,P-channel,-30V,-4A,60mR@4.5V,-0.9V,SOT-23,Alpha & Omega,AO3401A,UMW,AO3401A,Transistor_FET:AO3401A,Package_TO_SOT_SMD:SOT-23,,Q MOSFET P-channel high-side switch,0,0,

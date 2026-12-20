@@ -1,0 +1,2 @@
+Part ID,Description,Value,Type,Rating,Mount,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+SW TACT SPST-NO 5.2mm SMD,SWITCH TACTILE SPST-NO 50MA 12V 5.2X5.2MM SMD,SW_Push,Tactile SPST-NO,50mA 12V,SMD,SMD 5.2x5.2,ALPS Alpine,SKQGABE010,,,Switch:SW_Push,Button_Switch_SMD:SW_SPST_SKQG_WithoutStem,,switch tactile pushbutton button,0,0,

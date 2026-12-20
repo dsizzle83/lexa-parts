@@ -1,0 +1,5 @@
+Part ID,Description,Value,Color,Wavelength,VF,IF,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+LED RED 0603,LED RED 631NM 20MA 0603 WATER CLEAR,Red,Red,631nm,2.0V,20mA,0603,Lite-On,LTST-C191KRKT,Everlight,19-217/R6C-AL1M2VY/6T,Device:LED,LED_SMD:LED_0603_1608Metric,,LED indicator red,0,0,
+LED GREEN 0603,LED YELLOW-GREEN 574NM 20MA 0603 WATER CLEAR,Green,Yellow-green,574nm,2.0V,20mA,0603,Lite-On,LTST-C191KGKT,,,Device:LED,LED_SMD:LED_0603_1608Metric,,LED indicator green,0,0,
+LED RED PLCC-4 LS E67F,LED SUPER RED 633NM PLCC-4 (OSRAM TOPLED),Red,Red,633nm,2.15V,50mA,PLCC-4,OSRAM,LS E67F-ABBB-1-1-Z,,,Lexa_Symbols:LS_E67F,Lexa_Footprints:OSRAM-LS-E67F,,LED indicator red PLCC TOPLED,0,0,Transferred from frontlane_misc. Brightness bin (-ABBB-1-1-Z) is a guess: pick the bin you buy
+LED RED PLCC-4 QLSP28RD,LED RED PLCC-4 3 CATHODES / COMMON ANODE PIN 3,Red,Red,,,,PLCC-4,Quelighting,QLSP28RD,,,Lexa_Symbols:QLSP28RD,LED_SMD:LED_Avago_PLCC4_3.2x2.8mm_CW,,LED indicator red PLCC,0,0,Transferred from frontlane_misc. Pinout copied from the old symbol; the datasheet pinout is an image and was not checked

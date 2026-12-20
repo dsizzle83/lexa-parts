@@ -6,8 +6,10 @@ description: Add, find or update parts in the user's Lexa parts library (the lex
 # Lexa parts library
 
 The library is a KiCad **database library**: each part is a row in a CSV, built into
-SQLite and read by KiCad through ODBC. Parts point at stock KiCad symbols and footprints;
-the rows carry the BOM data.
+SQLite and read by KiCad through ODBC. Parts point at stock KiCad symbols and footprints, or
+at the repo's own `Lexa_Symbols` / `Lexa_Footprints` libraries; the rows carry the BOM data.
+The user wants to move away from the KiCad standard library over time: new custom symbols and
+footprints go in Lexa_Symbols / Lexa_Footprints (via Konnect only), never into other libraries.
 
 - Repo: `D:\lexa-parts` (GitHub `dsizzle83/lexa-parts`, **public**)
 - KiCad library nickname: `Lexa_Parts` (type Database); one sub-library per table,
@@ -18,10 +20,13 @@ the rows carry the BOM data.
 
 | Path | Role |
 |---|---|
-| `database/<TABLE>.csv` | Generated rows. **Never edit by hand**: a generator rewrites it. |
-| `database/<TABLE>.extra.csv` | Hand-added rows for that table. Survive regeneration. |
+| `database/RES_<case>.csv`, `database/CAP_<case>.csv` (0201-1210) | Generated rows. **Never edit by hand**: a generator rewrites it. |
+| `database/<TABLE>.extra.csv` | Hand-added rows for a generated table. Survive regeneration. |
+| `database/<CLASS>.csv` (IC, CONN, ..., RES_AXIAL, RES_1216, CAP_SMD, CAP_THT) | Hand-curated tables, rows appended directly. |
+| `symbols/Lexa_Symbols.kicad_sym`, `footprints/Lexa_Footprints.pretty` | Own symbols/footprints (Konnect only). `3dmodels/` is local, not committed. |
+| `tools/check_parts.py` | Checks every row: symbol and footprint exist, pins match pads, no distributor datasheet links. Run before committing. |
 | `tools/catalog.py` | Read-only lookup in the JLCPCB catalog snapshot: `mpn <MPN...>`, `search <words...> [--limit N]`, `info`. |
-| `tools/add_part.py` | Appends one row to `<TABLE>.extra.csv` after checks (table exists, known columns, Part ID and MPN unique). `--tables` lists tables and columns. |
+| `tools/add_part.py` | Adds one row (to `<TABLE>.extra.csv` for generated tables, else to `<TABLE>.csv`) after checks (table exists, known columns, Part ID and MPN unique; MPN may be empty only with Exclude_BOM=1). `--tables` lists tables and columns. |
 | `tools/build_db.py` | Builds `lexa-parts.sqlite` from all CSVs. Fails if KiCad holds the file open: ask the user to close KiCad, then rerun. |
 | `tools/gen_resistors.py`, `tools/gen_capacitors.py` | Regenerate the RES_/CAP_ tables from a catalog snapshot. |
 | `tools/gen_dbl.py` | Writes `Lexa_Parts.kicad_dbl` (libraries and visible fields). Never hand-edit the .kicad_dbl. |
@@ -31,9 +36,13 @@ date with `catalog.py info`; refresh through Konnect if it is old, and ask befor
 
 ## Adding a part
 
-1. **Classify** the part and find its table (`RES_<case>`, `CAP_<case>`, ...). If no table
-   fits (a new category, or a case size with no table), stop and propose the new table, its
-   Part ID format and fields to the user. Do not invent a category's conventions alone.
+1. **Classify** the part and find its table. Classes: RES, CAP (all capacitor types: ceramic,
+   electrolytic, tantalum, polymer, supercap — never a separate class), THERM, POT, IND, FB
+   (beads and common-mode chokes), XFMR, DIODE (incl. Zener/Schottky), TVS (TVS, ESD arrays,
+   MOVs), LED, FET, BJT, IC (all ICs and power modules, one table, Function tag), XTAL, CONN, SW,
+   RLY, FUSE (incl. PTC), MISC (test points, modules, buzzers, antennas, batteries), MECH.
+   Follow the class's Part ID pattern in `docs/part-conventions.md`. If no class fits, stop and
+   propose a new class, its Part ID format and columns to the user.
 2. **Look for it first.** Search the table CSVs (generated and extra) for the MPN and for the
    Part ID it would get. If it is there, tell the user its Part ID and library; add nothing.
 3. **Get the facts from the catalog**, not memory: `python tools/catalog.py mpn <MPN>`. Take
@@ -53,8 +62,11 @@ date with `catalog.py info`; refresh through Konnect if it is old, and ask befor
    alternate without telling the user.
 5. **Build the row** with the section's naming rules below and add it:
    `python tools/add_part.py <TABLE> "Part ID=..." "Description=..." ...` (fill every column).
-6. `python tools/build_db.py`, then confirm the row reads back.
-7. **Commit** locally with a message naming the part. **Ask before pushing**: the repo is public.
+6. If the part needs its own symbol or footprint, create it in Lexa_Symbols / Lexa_Footprints
+   through Konnect (`create_symbol`, `create_footprint`), with pin numbers from the datasheet.
+7. `python tools/check_parts.py <TABLE>` must pass; then `python tools/gen_dbl.py` (if a table
+   or class was added) and `python tools/build_db.py`, and confirm the row reads back.
+8. **Commit** locally with a message naming the part. **Ask before pushing**: the repo is public.
 
 Batch requests (a whole family or series) go through a generator script, not row by row.
 Write or extend `tools/gen_<family>.py`, report coverage counts, and commit.
@@ -89,9 +101,17 @@ asks for that specific change.
 - **Hand-added resistors** (other tolerances or families in these cases, e.g. 0.1% thin film,
   5%, current sense) go in `RES_<case>.extra.csv` with the same Part ID format and columns.
   The Part ID's tolerance and power reflect that part (`RES 10K 0.1% 1/10W 0603`).
-  A case with no table (2010, 2512, through-hole) needs a new table: ask first.
+  A case with no table (2010, 2512) needs a new table: ask first. Existing non-chip tables:
+  `RES_AXIAL` (`RES 10K 1% 1/4W AXIAL-0207`) and `RES_1216` (shunt, `RES 0.001R 1% 3W 1216`).
 
-## Ceramic capacitors — DRAFT (confirm with the user before treating as final)
+## Capacitors — DRAFT (confirm with the user before treating as final)
+
+All capacitors share one column set, with Type (`Ceramic`, `Aluminum electrolytic`,
+`Supercapacitor`, ...), ESR and Lifetime. Non-ceramics go in `CAP_SMD` / `CAP_THT`:
+Part ID `CAP 100uF 25V AL 20% SMD-6.3x7.7`, `CAP 1F 2.7V EDLC -10+30% RAD-8x14`
+(codes AL, POLY, TA, EDLC; case `SMD-<dia>x<h>` / `RAD-<dia>x<len>`), symbol `Device:C_Polarized`.
+
+Ceramics:
 
 - **Tables:** `CAP_0201` ... `CAP_1210`. Generated from the catalog: one row per distinct
   (case, value, voltage, dielectric, tolerance) that **Yageo CC** lists in C0G (NP0 written
@@ -104,6 +124,15 @@ asks for that specific change.
   footprint `Capacitor_SMD:C_<case>_<metric>Metric`.
 - **Shown on the schematic:** Value, Voltage, Dielectric, Case. LCSC, MPN_Check and ALT_Check
   are library records only, as for resistors.
+
+## Other classes
+
+One hand-curated table per class with columns `Part ID, Description, Value, <class columns>,
+Case, MFG, MPN, ALT_MFG_1, ALT_MPN_1, Symbol, Footprint, Datasheet, Keywords, Exclude_BOM,
+Exclude_Board, Notes`. Class columns, Value conventions and Part ID examples are in the table in
+`docs/part-conventions.md`. Prefer low-cost, well-stocked parts from established makers. Use
+Exclude_BOM=1 for copper-only parts (test pads, NPTH holes, outlines). Write verification
+caveats in Notes.
 
 ## Rules
 

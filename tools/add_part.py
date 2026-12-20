@@ -1,4 +1,8 @@
-"""Append a hand-added part to database/<TABLE>.extra.csv, with checks.
+"""Add a part to a table, with checks.
+
+Generated tables (RES_/CAP_ chip sizes, rewritten by gen_resistors.py / gen_capacitors.py) get
+hand-added rows in database/<TABLE>.extra.csv, so a re-generate keeps them. Every other table is
+curated by hand and the row is appended to database/<TABLE>.csv itself.
 
   python tools/add_part.py RES_0603 "Part ID=RES 2.2R 5% 1/10W 0603" "MPN=..." ...
   python tools/add_part.py RES_0603 --json row.json
@@ -7,19 +11,22 @@
 Checks before writing:
   - the table exists (database/<TABLE>.csv)
   - every column named exists in that table; columns left out are written empty
-  - Part ID and MPN are filled in
+  - Part ID is filled in, and MPN too unless the part is kept out of the BOM (Exclude_BOM=1)
   - the Part ID is not already used in that table (generated or extra rows)
   - the MPN is not already in any table (as MPN or ALT_MPN_*), so a part is not added twice
 Nothing is written if any check fails. Run tools/build_db.py afterwards.
 """
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DB = ROOT / "database"
 KEY = "Part ID"
+# tables written by the generators; hand-added rows for them go to <TABLE>.extra.csv
+GENERATED = re.compile(r"^(RES|CAP)_(0201|0402|0603|0805|1206|1210)$")
 
 
 def read(path):
@@ -66,19 +73,22 @@ def main():
     unknown = [k for k in row if k not in header]
     if unknown:
         sys.exit(f"unknown column(s) for {table}: {unknown}; columns are {header}")
-    for need in (KEY, "MPN"):
-        if not row.get(need):
-            sys.exit(f"'{need}' is required")
+    if not row.get(KEY):
+        sys.exit(f"'{KEY}' is required")
+    if not row.get("MPN") and row.get("Exclude_BOM") != "1":
+        sys.exit("'MPN' is required (unless Exclude_BOM=1)")
+    if not GENERATED.match(table):
+        extra = gen  # curated table: append to <TABLE>.csv
 
-    extra_header, extra_rows = read(extra)
+    extra_header, extra_rows = read(extra) if extra != gen else (header, [])
     if extra_header is not None and extra_header != header:
         sys.exit(f"{extra.name} columns differ from {gen.name} (the generator changed its columns). "
                  f"Update {extra.name}'s header and rows to match before adding parts.")
     if any(r[KEY] == row[KEY] for r in gen_rows + extra_rows):
         sys.exit(f"{table} already has Part ID {row[KEY]!r}")
 
-    mpn = row["MPN"]
-    for p in DB.glob("*.csv"):
+    mpn = row.get("MPN", "")
+    for p in (DB.glob("*.csv") if mpn else []):
         _, rows = read(p)
         for r in rows:
             for col, val in r.items():

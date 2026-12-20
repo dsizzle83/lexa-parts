@@ -36,9 +36,11 @@ ALTERNATES = [("Samsung", "Samsung Electro-Mechanics", "CL%"),
               ("Murata", "Murata Electronics", "GRM%")]
 DIELECTRICS = {"C0G": "C0G", "NP0": "C0G", "NPO": "C0G", "X5R": "X5R", "X7R": "X7R"}
 
+# Same columns as the hand-curated CAP_SMD / CAP_THT tables (electrolytic, supercap, ...):
+# every capacitor type shares one CAP column set, with Type/ESR/Lifetime for non-ceramics.
 COLUMNS = ["Part ID", "Description", "Value", "Voltage", "Dielectric", "Tolerance",
-           "Case", "MFG", "MPN", "LCSC", "MPN_Check", "ALT_MFG_1", "ALT_MPN_1",
-           "ALT_Check", "Symbol", "Footprint", "Datasheet", "Keywords"]
+           "Case", "Type", "ESR", "Lifetime", "MFG", "MPN", "LCSC", "MPN_Check", "ALT_MFG_1",
+           "ALT_MPN_1", "ALT_Check", "Symbol", "Footprint", "Datasheet", "Keywords"]
 
 CAP_RE = re.compile(r"(?<![\d.])(\d+(?:\.\d+)?)\s*(pF|nF|uF|µF|μF)\b")
 VOLT_RE = re.compile(r"(?<![\d.])(\d+(?:\.\d+)?)\s*(k?)V\b")
@@ -232,6 +234,9 @@ def main():
                 "Dielectric": diel,
                 "Tolerance": tol,
                 "Case": case,
+                "Type": "Ceramic",
+                "ESR": "",
+                "Lifetime": "",
                 "MFG": "Yageo",
                 "MPN": mpn,
                 "LCSC": lcsc,

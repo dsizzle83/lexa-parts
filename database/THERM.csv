@@ -1,0 +1,2 @@
+Part ID,Description,Value,Type,Beta,Tolerance,Power,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+THERM NTC 10K 1% B3380 0402,THERMISTOR NTC 10K 1% B25/50=3380K 0402,10K,NTC,3380K,1%,100mW,0402,Murata,NCP15XH103F03RC,TDK,NTCG103JF103FT1S,Device:Thermistor_NTC,Resistor_SMD:R_0402_1005Metric,,thermistor NTC temperature sensor 10K,0,0,

@@ -1,0 +1,232 @@
+(footprint "PHOENIX_1986628"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.975 -36.585 0)
+		(layer "F.SilkS")
+		(uuid "719f35a9-7f7f-44be-8f04-f5b227a610bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PHOENIX_1986628"
+		(at 9.325 -35.145 0)
+		(layer "F.Fab")
+		(uuid "642dd3c8-97fd-4b52-ae4d-358d1822202c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "PHOENIX_1986628"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ffbb58ee-6ebd-4d84-a9c7-cec73be4c405")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86eb1904-9bfd-4790-9291-130edabb8b47")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2e53c77-891b-42f9-9954-cd94d0894125")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0 -33.4)
+		(end 11.7 -33.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d6e5afd-658a-4458-9891-67172770373f")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -33.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6dcd4277-2dc9-4f48-9132-bcc823ef6174")
+	)
+	(fp_line
+		(start 11.7 -33.4)
+		(end 11.7 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61de1338-164c-4846-a510-ea7cf602a122")
+	)
+	(fp_line
+		(start 11.7 0)
+		(end 0 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1732fa59-085f-47c3-8299-513c1c99d98f")
+	)
+	(fp_line
+		(start -0.25 -33.65)
+		(end -0.25 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c1b47c0-85fa-443f-a269-4c93c856ff82")
+	)
+	(fp_line
+		(start -0.25 0.25)
+		(end 11.95 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cb0386af-7216-4a66-a5ef-89bffb4ea177")
+	)
+	(fp_line
+		(start 11.95 -33.65)
+		(end -0.25 -33.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "54c979a6-50e9-4f92-ac54-eab18747ebed")
+	)
+	(fp_line
+		(start 11.95 0.25)
+		(end 11.95 -33.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1dc11f9d-979d-4a67-80f5-5951bedc9e7a")
+	)
+	(fp_line
+		(start 0 -33.4)
+		(end 11.7 -33.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7d8efc64-dc87-45b1-8d8e-b7e1fbf8a230")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -33.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7ae97ef0-d5f8-482e-9bb5-ba519334f379")
+	)
+	(fp_line
+		(start 11.7 -33.4)
+		(end 11.7 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "77513e40-144d-44ae-abcf-31a4165d793c")
+	)
+	(fp_line
+		(start 11.7 0)
+		(end 0 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3580cb96-9d8a-4152-9b74-259722203cfc")
+	)
+	(pad "1_1" thru_hole circle
+		(at 4.8 -23.7)
+		(size 3.216 3.216)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "30b3d2a4-d366-42f5-aa0a-f46127f67f7e")
+	)
+	(pad "1_2" thru_hole circle
+		(at 8.6 -23.7)
+		(size 3.216 3.216)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "8b9cc950-ac8a-4d54-b01a-29b69b8fa2b6")
+	)
+	(pad "1_3" thru_hole circle
+		(at 4.8 -8.7)
+		(size 3.216 3.216)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "046f9b17-2abc-4df8-8e8f-b95d1490a518")
+	)
+	(pad "1_4" thru_hole circle
+		(at 8.6 -8.7)
+		(size 3.216 3.216)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "c04956d1-3a70-4c24-97c2-52750e6d5a56")
+	)
+	(model "D:/lexa-parts/3dmodels/pxc_1986628_01_02_ZFKDS-10-10-00_3D.stp"
+		(offset
+			(xyz 11.75 28.1 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
+)

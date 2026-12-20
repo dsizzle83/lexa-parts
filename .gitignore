@@ -7,3 +7,5 @@ fp-info-cache
 *.sqlite
 *.sqlite.tmp
 __pycache__/
+# vendor 3D models (redistribution terms vary)
+3dmodels/

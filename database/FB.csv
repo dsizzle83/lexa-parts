@@ -1,0 +1,4 @@
+Part ID,Description,Value,Type,Current,DCR,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+FB 600R@100MHz 1.3A 0603,FERRITE BEAD 600 OHM @100MHZ 1.3A 0603,600R@100MHz,Ferrite bead,1.3A,150mR,0603,Murata,BLM18KG601SN1D,TAI-TECH,HCB1608KF-601T20,Device:FerriteBead,Inductor_SMD:L_0603_1608Metric,,FB ferrite bead EMI 600R,0,0,"Alt is higher spec (2A, 100mR)"
+FB 220R@100MHz 1.4A 0603,FERRITE BEAD 220 OHM @100MHZ 1.4A 0603,220R@100MHz,Ferrite bead,1.4A,100mR,0603,Murata,BLM18PG221SN1D,,,Device:FerriteBead,Inductor_SMD:L_0603_1608Metric,,FB ferrite bead EMI 220R,0,0,
+FB CMC 1K@100MHz 1.5A 3225,COMMON MODE CHOKE 2-LINE 1K OHM @100MHZ 1.5A 60V 3225,1K@100MHz,Common-mode choke,1.5A,100mR,3225,Bourns,SRF3225TP-102Y,,,Filter:Choke_CommonMode_FerriteCore_1243,Lexa_Footprints:SRF3225TP,,CMC common mode choke filter EMI USB CAN,0,0,

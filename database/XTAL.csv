@@ -1,0 +1,3 @@
+Part ID,Description,Value,Type,Load_Cap,Tolerance,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+XTAL 16MHz 9pF 10ppm 3225,CRYSTAL 16MHZ 9PF +-10PPM SMD 3225 4-PAD,16MHz,Crystal,9pF,10ppm,3225,YXC,X322516MLB4SI,,,Device:Crystal_GND24,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,crystal quartz oscillator 16MHz,0,0,
+XTAL 32.768kHz 12.5pF 20ppm 3215,CRYSTAL 32.768KHZ 12.5PF +-20PPM SMD 3215,32.768kHz,Crystal,12.5pF,20ppm,3215,NDK,NX3215SA-32.768K-STD-MUA-8,,,Device:Crystal,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,,crystal quartz RTC watch 32.768kHz,0,0,

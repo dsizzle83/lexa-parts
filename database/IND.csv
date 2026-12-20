@@ -1,0 +1,2 @@
+Part ID,Description,Value,Tolerance,Isat,Irms,DCR,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+IND 4.7uH 20% 2.5A 4020,INDUCTOR POWER SHIELDED 4.7UH 20% 4X4X2MM,4.7uH,20%,2.5A,1.34A,98mR,4020,Sunlord,SWPA4020S4R7MT,,,Device:L,Inductor_SMD:L_Sunlord_SWPA4020S,,L inductor power shielded buck 4.7uH,0,0,Isat/Irms from distributor catalog; confirm against Sunlord datasheet

@@ -1,0 +1,3 @@
+Part ID,Description,Value,Type,Current,Voltage,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
+FUSE 1A 63V FAST 1206,FUSE 1A 63V FAST-ACTING 1206,1A,Fast,1A,63V,1206,Littelfuse,0466001.NRHF,,,Device:Fuse,Fuse:Fuse_1206_3216Metric,,fuse fast-acting SMD,0,0,
+FUSE PTC 0.5A 13.2V 1206,PTC RESETTABLE FUSE 0.5A HOLD 13.2V 1206,0.5A,PTC resettable,0.5A hold,13.2V,1206,Bourns,MF-NSMF050-2,,,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,,PTC polyfuse resettable fuse,0,0,
