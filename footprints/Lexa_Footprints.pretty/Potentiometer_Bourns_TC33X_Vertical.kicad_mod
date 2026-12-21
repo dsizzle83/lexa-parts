@@ -1,0 +1,206 @@
+(footprint "Potentiometer_Bourns_TC33X_Vertical"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Potentiometer, Bourns, TC33X, Vertical, https://www.bourns.com/pdfs/TC33.pdf")
+  (tags "Potentiometer Bourns TC33X Vertical")
+  (attr smd)
+  (pad "1" smd rect (at -1.8 -1) (size 1.2 1.2) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 1.45 0) (size 1.5 1.6) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "3" smd rect (at -1.8 1) (size 1.2 1.2) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_line
+    (start -2.65 -1.85)
+    (end 2.45 -1.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "420dda45-c1ac-4016-9910-f819bfdae099")
+  )
+  (fp_line
+    (start -2.65 1.85)
+    (end -2.65 -1.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "afadfcb4-ce14-4473-8bd1-02ecddd0091e")
+  )
+  (fp_line
+    (start 2.45 -1.85)
+    (end 2.45 1.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "891badff-efb3-492b-9d0e-6d1343f82a96")
+  )
+  (fp_line
+    (start 2.45 1.85)
+    (end -2.65 1.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "ca9618d5-8bf1-46de-9cbc-319ea3e800da")
+  )
+  (fp_line
+    (start -2.6 -1.8)
+    (end -2.6 -1.1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "056c5d6c-3789-4b8b-81b9-9efc44a73c8e")
+  )
+  (fp_line
+    (start -2.1 -0.2)
+    (end -2.1 0.2)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "7d5f5954-540b-4567-9454-4de319054969")
+  )
+  (fp_line
+    (start -1.9 -1.8)
+    (end -2.6 -1.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "34fda01d-0941-4ebb-8a2d-5a03c70f9f80")
+  )
+  (fp_line
+    (start -1 -1.6)
+    (end 1.9 -1.6)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "2a5a7393-21a8-4f44-8994-1cc77076e000")
+  )
+  (fp_line
+    (start -1 1.6)
+    (end 1.9 1.6)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1882fae0-aac8-4928-9c0f-3dd62e012c74")
+  )
+  (fp_line
+    (start 1.9 -1.6)
+    (end 1.9 -1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "e3f68ee8-3f8a-4612-b0ad-d5055349e4ca")
+  )
+  (fp_line
+    (start 1.9 1.6)
+    (end 1.9 1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "01b572dd-48f2-43de-b380-a02d2ee84b26")
+  )
+  (fp_line
+    (start -2 -0.75)
+    (end -2 1.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "baf69d34-282c-483f-b9c4-698976976170")
+  )
+  (fp_line
+    (start -2 1.5)
+    (end 1.8 1.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ebb054d1-c7aa-425c-ac2e-1662e2a5c54b")
+  )
+  (fp_line
+    (start -1.25 -1.5)
+    (end -2 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "f154ce31-95aa-41c2-95cf-19f369aac026")
+  )
+  (fp_line
+    (start 1.8 -1.5)
+    (end -1.25 -1.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "7a967ef9-0c98-4564-9fbf-4e36147a0f57")
+  )
+  (fp_line
+    (start 1.8 1.5)
+    (end 1.8 -1.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "93597a71-f5ca-4ed0-9b39-0e1db162ab65")
+  )
+  (fp_circle
+    (center 0 0)
+    (end 1.5 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "5a22e315-0474-4a8c-9675-bc5676ee53ad")
+  )
+  (fp_circle
+    (center 0 0)
+    (end 1.8 0)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "Dwgs.User")
+    (uuid "42a269e2-7b18-4466-9f58-cbae05b0b903")
+  )
+  (fp_text reference "REF**" (at -0.1000 -2.8500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Potentiometer_Bourns_TC33X_Vertical" (at -0.1000 2.8500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Potentiometer_SMD.3dshapes/Potentiometer_Bourns_TC33X_Vertical.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

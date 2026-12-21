@@ -1,6 +1,7 @@
 Part ID,Description,Value,Type,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
-TP THT RED 5000,TEST POINT THT MINIATURE RED,TP,Test point,THT,Keystone,5000,,,Connector:TestPoint,TestPoint:TestPoint_Keystone_5000-5004_Miniature,,test point testpoint probe,0,0,
-TP SMD 5015,TEST POINT SMD MICRO-MINI,TP,Test point,SMD,Keystone,5015,,,Connector:TestPoint,TestPoint:TestPoint_Keystone_5015_Micro_Mini,,test point testpoint probe SMD,0,0,
-TP PAD 1.0mm,"TEST POINT PAD 1.0MM (COPPER ONLY, NOT IN BOM)",TP,Test point,Pad,,,,,Connector:TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,test point testpoint pad,1,0,
+TP THT RED 5000,TEST POINT THT MINIATURE RED,TP,Test point,THT,Keystone,5000,,,Lexa_Symbols:TestPoint,Lexa_Footprints:TestPoint_Keystone_5000-5004_Miniature,,test point testpoint probe,0,0,
+TP SMD 5015,TEST POINT SMD MICRO-MINI,TP,Test point,SMD,Keystone,5015,,,Lexa_Symbols:TestPoint,Lexa_Footprints:TestPoint_Keystone_5015_Micro_Mini,,test point testpoint probe SMD,0,0,
+TP PAD 1.0mm,"TEST POINT PAD 1.0MM (COPPER ONLY, NOT IN BOM)",TP,Test point,Pad,,,,,Lexa_Symbols:TestPoint,Lexa_Footprints:TestPoint_Pad_D1.0mm,,test point testpoint pad,1,0,
 MISC DOPPLER RADAR HB100,10.525GHZ DOPPLER MICROWAVE MOTION SENSOR MODULE HEADER,HB100,Module,Module,AgilSense,HB100,,,Lexa_Symbols:HB100,Lexa_Footprints:HB100,,radar doppler microwave motion sensor module,0,0,Transferred from frontlane_misc. Manufacturer not verified
 MISC ARDUINO UNO SHIELD OUTLINE,ARDUINO UNO SHIELD HEADERS AND OUTLINE (NOT IN BOM),UNO_SHIELD,Board outline,Shield,,,,,Lexa_Symbols:UNO_SHIELD,Lexa_Footprints:uno_shield,,Arduino Uno shield outline,1,0,Transferred from frontlane_misc
+MISC LABEL BLANK 0.4x0.4in,LABEL POLYESTER BLANK 0.4X0.4IN (NOT ON BOARD),Label,Label,0.4x0.4in,3M,TAAE-014000,,,Lexa_Symbols:Label,,,label serial number marking,0,1,"From the Gibson BOM description only (""blank poly label 0.4x0.4in""); no 3M document found for TAAE-014000 - material and size unverified. BOM-only item: no footprint; symbol is a pinless copy of KiCad Auxiliary_Items:Label (on_board no)."

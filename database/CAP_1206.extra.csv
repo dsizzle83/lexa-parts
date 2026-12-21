@@ -1,0 +1,3 @@
+Part ID,Description,Value,Voltage,Dielectric,Tolerance,Case,Type,ESR,Lifetime,MFG,MPN,LCSC,MPN_Check,ALT_MFG_1,ALT_MPN_1,ALT_Check,Symbol,Footprint,Datasheet,Keywords
+CAP 100uF 10V X5R 20% 1206,CAP CER 100UF 10V X5R 20% 1206,100uF,10V,X5R,20%,1206,Ceramic,,,Murata,GRM31CR61A107MEA8L,,,,,,Lexa_Symbols:C,Lexa_Footprints:C_1206_3216Metric,,C cap capacitor ceramic MLCC X5R 1206 100uF
+CAP 47uF 16V X5R 20% 1206,CAP CER 47UF 16V X5R 20% 1206,47uF,16V,X5R,20%,1206,Ceramic,,,Taiyo Yuden,EMK316BBJ476ML-T,,,,,,Lexa_Symbols:C,Lexa_Footprints:C_1206_3216Metric,,C cap capacitor ceramic MLCC X5R 1206 47uF

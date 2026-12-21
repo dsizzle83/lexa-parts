@@ -1,0 +1,138 @@
+(footprint "SW_Push_1P1T_NO_CK_KSC6xxJ"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Tactile switch, 6.2x6.25 mm, H7.68 mm, J leads, https://www.ckswitches.com/media/1972/ksc6.pdf")
+  (tags "CK C&K SPST")
+  (attr smd)
+  (pad "1" smd roundrect (at -2.9 -2) (size 2.8 1) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "1" smd roundrect (at 2.9 -2) (size 2.8 1) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at -2.9 2) (size 2.8 1) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at 2.9 2) (size 2.8 1) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (fp_rect
+    (start -4.55 -3.38)
+    (end 4.55 3.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "ac084fa8-ec65-4339-9970-f563cf86db02")
+  )
+  (fp_line
+    (start -3.21 -3.235)
+    (end -3.21 -2.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "62743e5d-72d0-44e2-ab4f-29801b5b8ac6")
+  )
+  (fp_line
+    (start -3.21 -1.2)
+    (end -3.21 1.2)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "5ac2d5bc-2ffb-4fc5-a924-591946c2f369")
+  )
+  (fp_line
+    (start -3.21 2.8)
+    (end -3.21 3.235)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "eff47345-7f16-4bc8-99f6-3ccbac0ca753")
+  )
+  (fp_line
+    (start -3.21 3.235)
+    (end 3.21 3.235)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "d68ec53f-5973-4d89-8d4b-2f6f012d7138")
+  )
+  (fp_line
+    (start 3.21 -3.235)
+    (end -3.21 -3.235)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "e3932a06-c634-4ceb-b696-deb7b3214e91")
+  )
+  (fp_line
+    (start 3.21 -2.8)
+    (end 3.21 -3.235)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "b2be00e3-2b26-41f5-a25f-06b1404514e1")
+  )
+  (fp_line
+    (start 3.21 1.2)
+    (end 3.21 -1.2)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "44974c81-46c9-449b-8bdf-110d33e13372")
+  )
+  (fp_line
+    (start 3.21 3.235)
+    (end 3.21 2.93)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "bf34db7f-3490-4f46-a42b-ed81b94c4ef1")
+  )
+  (fp_rect
+    (start -3.1 -3.125)
+    (end 3.1 3.125)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "2a2f110e-e4c7-42e9-a7c8-fd59ddb28655")
+  )
+  (fp_circle
+    (center 0 0)
+    (end 1.45 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "fcbf746f-1cc8-45f1-8e89-eb7901ccb370")
+  )
+  (fp_text reference "REF**" (at 0.0000 -3.7500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "SW_Push_1P1T_NO_CK_KSC6xxJ" (at 0.0000 3.7500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_KSC6xxJ.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

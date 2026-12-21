@@ -244,8 +244,8 @@ def main():
                 "ALT_MFG_1": alt_mfg,
                 "ALT_MPN_1": alt_mpn,
                 "ALT_Check": alt_check,
-                "Symbol": "Device:C",
-                "Footprint": f"Capacitor_SMD:C_{case}_{metric}Metric",
+                "Symbol": "Lexa_Symbols:C",
+                "Footprint": f"Lexa_Footprints:C_{case}_{metric}Metric",
                 "Datasheet": clean_datasheet(ds),
                 "Keywords": f"C cap capacitor ceramic MLCC {diel} {case} {val}",
             })

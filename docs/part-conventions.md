@@ -26,8 +26,8 @@ The jumper uses `JUMPER` as its tolerance: `RES 0R JUMPER 1/10W 0603`.
 | MPN_Check | see below | library record only, not a KiCad field |
 | ALT_MFG_1 / ALT_MPN_1 | `Stackpole` / `RMCF0603FT3K30` | no |
 | ALT_Check | see below | library record only, not a KiCad field |
-| Symbol | `Device:R_US` | |
-| Footprint | `Resistor_SMD:R_0603_1608Metric` | |
+| Symbol | `Lexa_Symbols:R_US` | |
+| Footprint | `Lexa_Footprints:R_0603_1608Metric` | |
 | Datasheet | manufacturer URL, or blank (distributor-hosted LCSC/JLCPCB links are never used) | no |
 | Keywords | `R res resistor 0603 3.3K` | |
 
@@ -62,8 +62,8 @@ capacitor is hand-curated in `CAP_SMD` (SMD cans, tantalum) or `CAP_THT` (radial
 `CAP 100uF 25V AL 20% SMD-6.3x7.7`, `CAP 470uF 25V AL 20% RAD-10x12.5`,
 `CAP 1F 2.7V EDLC -10+30% RAD-8x14`. Codes: `AL` aluminum electrolytic, `POLY` aluminum polymer,
 `TA` tantalum, `EDLC` supercapacitor. Case is `SMD-<dia>x<height>` or `RAD-<dia>x<length>` in mm.
-Symbol `Device:C_Polarized`; footprints `Capacitor_SMD:CP_Elec_<size>` /
-`Capacitor_THT:CP_Radial_D<dia>mm_P<pitch>mm`. ESR and Lifetime (`2000h @105C`) are hidden fields.
+Symbol `Lexa_Symbols:C_Polarized`; footprints `Lexa_Footprints:CP_Elec_<size>` /
+`Lexa_Footprints:CP_Radial_D<dia>mm_P<pitch>mm`. ESR and Lifetime (`2000h @105C`) are hidden fields.
 
 ### Ceramic (MLCC) tables
 
@@ -77,8 +77,8 @@ only for makers whose scheme was checked against the catalog with zero mismatche
 **Description:** `CAP CER 100NF 50V X7R 10% 0603`.
 **Value notation:** `4.7pF`, `100pF`, `10nF`, `100nF`, `1uF`, `22uF`; voltages of 1000V and up as `1kV`.
 
-Columns are the same as resistors, with `Dielectric` instead of `Power`. Symbol `Device:C`,
-footprint `Capacitor_SMD:C_<case>_<metric>Metric`. Shown on the schematic: Value, Voltage,
+Columns are the same as resistors, with `Dielectric` instead of `Power`. Symbol `Lexa_Symbols:C`,
+footprint `Lexa_Footprints:C_<case>_<metric>Metric`. Shown on the schematic: Value, Voltage,
 Dielectric, Case.
 
 **Alternate** (ALT_MFG_1/ALT_MPN_1): Samsung CL with identical specs, else Murata GRM, else the

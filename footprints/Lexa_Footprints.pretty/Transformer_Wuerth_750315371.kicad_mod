@@ -1,0 +1,149 @@
+(footprint "Transformer_Wuerth_750315371"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Power Transformer, horizontal core with bobbin, 6 pin, 2.54mm pitch, 11.24mm row spacing, 12.6x8.3x4.1mm")
+  (tags "transformer flyback")
+  (attr smd)
+  (pad "1" smd rect (at -5.62 -2.54) (size 1.83 1.09) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd roundrect (at -5.62 0) (size 1.83 1.09) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.05))
+  (pad "3" smd roundrect (at -5.62 2.54) (size 1.83 1.09) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.05))
+  (pad "4" smd roundrect (at 5.62 2.54) (size 1.83 1.09) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.05))
+  (pad "5" smd roundrect (at 5.62 0) (size 1.83 1.09) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.05))
+  (pad "6" smd roundrect (at 5.62 -2.54) (size 1.83 1.09) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.05))
+  (fp_line
+    (start -6.78 -4.4)
+    (end 6.78 -4.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2cbb2363-1fd6-4338-86d4-2fe4848a854c")
+  )
+  (fp_line
+    (start -6.78 4.4)
+    (end -6.78 -4.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "f313189b-b60f-48a8-b63d-a2be28fb0dfc")
+  )
+  (fp_line
+    (start 6.78 -4.4)
+    (end 6.78 4.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "d3beb757-628a-40ef-8dc1-43fdf2f9f583")
+  )
+  (fp_line
+    (start 6.78 4.4)
+    (end -6.78 4.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "b2bd836d-d489-462d-be18-03a83fea7e6e")
+  )
+  (fp_line
+    (start -4.625 -4.25)
+    (end 4.625 -4.25)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ed9294ab-0324-484b-b955-7235acae88c7")
+  )
+  (fp_line
+    (start 4.625 4.25)
+    (end -4.625 4.25)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "6a38660d-d277-4ef6-89be-491a6ddf89f4")
+  )
+  (fp_poly
+    (pts
+      (xy -5.6 -3.35) (xy -5.84 -3.68) (xy -5.36 -3.68)
+    )
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill yes)
+    (layer "F.SilkS")
+    (uuid "58b3c11a-d4d9-495c-908c-c4478cc97ca9")
+  )
+  (fp_line
+    (start -4.625 -3.1)
+    (end -3.63 -4.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "1ffa529e-d656-47cb-a8eb-ea764a351915")
+  )
+  (fp_line
+    (start -4.625 4.15)
+    (end -4.625 -3.1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e0dd089e-8d98-4103-8a33-f43873f22660")
+  )
+  (fp_line
+    (start -3.63 -4.15)
+    (end 4.625 -4.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "2486fe4e-f75d-487f-a57a-c11eb911c85e")
+  )
+  (fp_line
+    (start 4.625 -4.15)
+    (end 4.625 4.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "4376311a-aabc-4c03-b9cf-00580b570ada")
+  )
+  (fp_line
+    (start 4.625 4.15)
+    (end -4.625 4.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "259c3684-727f-483b-83ed-21e8aef7c066")
+  )
+  (fp_text reference "REF**" (at 0.0000 -4.3350 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Transformer_Wuerth_750315371" (at 0.0000 4.3350 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Transformer_SMD.3dshapes/Transformer_Wuerth_750315371.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

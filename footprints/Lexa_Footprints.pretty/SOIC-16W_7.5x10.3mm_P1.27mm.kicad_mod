@@ -1,0 +1,241 @@
+(footprint "SOIC-16W_7.5x10.3mm_P1.27mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "SOIC, 16 Pin (JEDEC MS-013AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_wide-rw/rw_16.pdf)")
+  (tags "SOIC SO")
+  (attr smd)
+  (pad "1" smd roundrect (at -4.65 -4.445) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at -4.65 -3.175) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "3" smd roundrect (at -4.65 -1.905) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "4" smd roundrect (at -4.65 -0.635) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "5" smd roundrect (at -4.65 0.635) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "6" smd roundrect (at -4.65 1.905) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "7" smd roundrect (at -4.65 3.175) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "8" smd roundrect (at -4.65 4.445) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "9" smd roundrect (at 4.65 4.445) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "10" smd roundrect (at 4.65 3.175) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "11" smd roundrect (at 4.65 1.905) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "12" smd roundrect (at 4.65 0.635) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "13" smd roundrect (at 4.65 -0.635) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "14" smd roundrect (at 4.65 -1.905) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "15" smd roundrect (at 4.65 -3.175) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "16" smd roundrect (at 4.65 -4.445) (size 2.05 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (fp_line
+    (start -5.93 -5)
+    (end -4 -5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "f0357927-ad62-4ff4-a28a-3ce4683b07d0")
+  )
+  (fp_line
+    (start -5.93 5)
+    (end -5.93 -5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2a1b5a6e-b903-42c5-a8bf-cfd4256d8968")
+  )
+  (fp_line
+    (start -4 -5.4)
+    (end 4 -5.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "8c6fe663-978a-4967-8573-839b7564308e")
+  )
+  (fp_line
+    (start -4 -5)
+    (end -4 -5.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2effd133-1be4-4225-b97b-3d49b09763b9")
+  )
+  (fp_line
+    (start -4 5)
+    (end -5.93 5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "4fa4144f-fff0-403e-b388-972c8737911e")
+  )
+  (fp_line
+    (start -4 5.4)
+    (end -4 5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "dc6847ae-e04f-4e93-af28-778cf8b5d599")
+  )
+  (fp_line
+    (start 4 -5.4)
+    (end 4 -5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "7d140776-3ced-4179-b4aa-d602d3337e71")
+  )
+  (fp_line
+    (start 4 -5)
+    (end 5.93 -5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "8ffb726d-525b-459d-a4dd-cff669103684")
+  )
+  (fp_line
+    (start 4 5)
+    (end 4 5.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "b2691791-dcbd-4f28-bfc2-10c303ba6c4a")
+  )
+  (fp_line
+    (start 4 5.4)
+    (end -4 5.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2577afd7-39b1-45ed-ae1f-69f0ef2cf6fc")
+  )
+  (fp_line
+    (start 5.93 -5)
+    (end 5.93 5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "58660fbc-b4d9-40dd-bb4a-5e74b10666d5")
+  )
+  (fp_line
+    (start 5.93 5)
+    (end 4 5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "408c0fb9-ec02-4fa2-888b-dcf553c1c3e3")
+  )
+  (fp_line
+    (start -3.86 -5.26)
+    (end 3.86 -5.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "37e875b2-08a7-4be0-a334-ea1326e64cc3")
+  )
+  (fp_line
+    (start -3.86 -5.005)
+    (end -3.86 -5.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "e4f40d61-c042-4a98-9228-4c2576330ea7")
+  )
+  (fp_line
+    (start -3.86 5.26)
+    (end -3.86 5.005)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "d9bcf57b-cb86-4fd7-ac35-8d4fc70a8768")
+  )
+  (fp_line
+    (start 3.86 -5.26)
+    (end 3.86 -5.005)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "6c19e035-6098-465c-bca0-ffc2cd65a0da")
+  )
+  (fp_line
+    (start 3.86 5.005)
+    (end 3.86 5.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "434d2de9-9486-4dbb-9b43-5d966aeb73ff")
+  )
+  (fp_line
+    (start 3.86 5.26)
+    (end -3.86 5.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "17c2aeda-9838-40d4-a2c0-68c90ea685dd")
+  )
+  (fp_poly
+    (pts
+      (xy -4.65 -5.01) (xy -4.99 -5.48) (xy -4.31 -5.48)
+    )
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill yes)
+    (layer "F.SilkS")
+    (uuid "93946604-3966-48fa-a76e-0ff0c9620b8d")
+  )
+  (fp_poly
+    (pts
+      (xy -2.75 -5.15) (xy 3.75 -5.15) (xy 3.75 5.15) (xy -3.75 5.15) (xy -3.75 -4.15)
+    )
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "6b834895-4fca-4197-8413-74ca32309b89")
+  )
+  (fp_text reference "REF**" (at 0.0000 -5.9950 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "SOIC-16W_7.5x10.3mm_P1.27mm" (at 0.0000 5.9950 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-16W_7.5x10.3mm_P1.27mm.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

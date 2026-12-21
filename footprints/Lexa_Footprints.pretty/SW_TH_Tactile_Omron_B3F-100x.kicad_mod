@@ -1,0 +1,156 @@
+(footprint "SW_TH_Tactile_Omron_B3F-100x"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Tactile switch, 6x6 mm, H4.3 mm, 6.5 mm pitch, https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf")
+  (tags "Omron B3F-10xx SPST 1P1T")
+  (attr through_hole)
+  (pad "1" thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
+  (pad "1" thru_hole circle (at 6.5 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 0 4.5) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 6.5 4.5) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
+  (fp_line
+    (start -1.1 -1.1)
+    (end -1.1 5.6)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "0e46a52c-1eac-4078-96d6-7a3a307933df")
+  )
+  (fp_line
+    (start -1.1 -1.1)
+    (end 7.6 -1.1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "1e666f43-bfe8-404a-98c4-f312a06f0adb")
+  )
+  (fp_line
+    (start -1.1 5.6)
+    (end 7.6 5.6)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "e9dfd757-de0f-41d2-8416-87569a1dacec")
+  )
+  (fp_line
+    (start 7.6 5.6)
+    (end 7.6 -1.1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "0d08fdb4-afe6-4c1a-8f6d-bee67446b4f0")
+  )
+  (fp_line
+    (start 0.13 3.35)
+    (end 0.13 1.15)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "9b372f60-597f-404d-9f18-5acb2c940345")
+  )
+  (fp_line
+    (start 0.75 -0.87)
+    (end 5.75 -0.87)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ed0c9df8-c9ce-4748-900a-09a95f4ea1b9")
+  )
+  (fp_line
+    (start 0.75 5.37)
+    (end 5.75 5.37)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "9c4b5576-b84c-471c-82ac-4e60c63ea80f")
+  )
+  (fp_line
+    (start 6.37 1.15)
+    (end 6.37 3.35)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "d08dde36-e6b3-4ff0-b0c5-d325cc94760a")
+  )
+  (fp_circle
+    (center 3.25 2.25)
+    (end 5 2.25)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.SilkS")
+    (uuid "077c4e99-d904-4599-942b-1859a007fbd5")
+  )
+  (fp_line
+    (start 0.25 -0.75)
+    (end 0.25 5.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "11b9c3e1-3da5-47b2-8b36-4e724cb2c3d1")
+  )
+  (fp_line
+    (start 0.25 -0.75)
+    (end 6.25 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "7e14548e-fa17-42bc-8892-03cceef9bc5c")
+  )
+  (fp_line
+    (start 0.25 5.25)
+    (end 6.25 5.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a9eca193-3232-4f6d-bc16-5a1ae4d02ab9")
+  )
+  (fp_line
+    (start 6.25 -0.75)
+    (end 6.25 5.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b949556c-d1cd-4d7c-be47-4f7e54dbf60e")
+  )
+  (fp_text reference "REF**" (at 3.2500 -2.3500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "SW_TH_Tactile_Omron_B3F-100x" (at 3.2500 6.8500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_TH_Tactile_Omron_B3F-100x.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

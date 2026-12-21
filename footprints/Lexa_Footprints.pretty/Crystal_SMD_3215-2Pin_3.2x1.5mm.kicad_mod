@@ -1,0 +1,123 @@
+(footprint "Crystal_SMD_3215-2Pin_3.2x1.5mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "SMD Crystal FC-135 https://support.epson.biz/td/api/doc_check.php?dl=brief_FC-135R_en.pdf")
+  (tags "SMD SMT Crystal")
+  (attr smd)
+  (pad "1" smd rect (at 1.25 0) (size 1 1.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at -1.25 0) (size 1 1.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_line
+    (start -2 -1.15)
+    (end -2 1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "01da018d-8b81-4c1c-8d84-cd2e88ac137e")
+  )
+  (fp_line
+    (start -2 -1.15)
+    (end 2 -1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "b35634fa-80ca-4725-8275-820e9566466b")
+  )
+  (fp_line
+    (start -2 1.15)
+    (end 2 1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "f52d6a61-f19c-40e7-9bca-6be0b7a1c1f9")
+  )
+  (fp_line
+    (start 2 -1.15)
+    (end 2 1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "515901b9-9328-48f1-9e18-88af18888775")
+  )
+  (fp_line
+    (start -0.675 -0.875)
+    (end 0.675 -0.875)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "19adc468-c3b0-405e-8feb-ac5293252631")
+  )
+  (fp_line
+    (start -0.675 0.875)
+    (end 0.675 0.875)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "f18e86c7-50c7-4e91-8d38-babed2a0a86a")
+  )
+  (fp_line
+    (start -1.6 -0.75)
+    (end -1.6 0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "dbf4ce52-db29-497b-a1d6-73ea2b55a358")
+  )
+  (fp_line
+    (start -1.6 -0.75)
+    (end 1.6 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ec5c08fd-aa5c-4be0-8295-6373b87bda8a")
+  )
+  (fp_line
+    (start -1.6 0.75)
+    (end 1.6 0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "295cc748-b175-41c7-b793-ee33da796d86")
+  )
+  (fp_line
+    (start 1.6 -0.75)
+    (end 1.6 0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d60f21c4-08df-469b-91b9-f36e1ae3330d")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Crystal_SMD_3215-2Pin_3.2x1.5mm" (at 0.0000 2.1500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3215-2Pin_3.2x1.5mm.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

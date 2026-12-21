@@ -1,0 +1,344 @@
+(footprint "TerminalBlock_CUI_TB007-508-05_1x05_P5.08mm_Horizontal"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Terminal Block CUI TB007-508-05, 5 pins, pitch 5.08mm, size 26x10.2mm, drill diameter 1.6mm, pad diameter 2.4mm, https://www.cuidevices.com/product/resource/tb007-508.pdf")
+  (tags "THT Terminal Block CUI TB007-508-05 pitch 5.08mm size 26x10.2mm drill 1.6mm pad 2.4mm")
+  (attr through_hole)
+  (pad "1" thru_hole roundrect (at 0 0) (size 2.4 2.4) (drill 1.6) (layers "*.Cu" "*.Mask") (roundrect_rratio 0.104167))
+  (pad "2" thru_hole circle (at 5.08 0) (size 2.4 2.4) (drill 1.6) (layers "*.Cu" "*.Mask"))
+  (pad "3" thru_hole circle (at 10.16 0) (size 2.4 2.4) (drill 1.6) (layers "*.Cu" "*.Mask"))
+  (pad "4" thru_hole circle (at 15.24 0) (size 2.4 2.4) (drill 1.6) (layers "*.Cu" "*.Mask"))
+  (pad "5" thru_hole circle (at 20.32 0) (size 2.4 2.4) (drill 1.6) (layers "*.Cu" "*.Mask"))
+  (fp_rect
+    (start -3.04 -5.4)
+    (end 23.96 5.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "60eddcd7-23ff-4ca3-885e-e06c2b2e240b")
+  )
+  (fp_line
+    (start -2.66 -5.02)
+    (end 23.58 -5.02)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "04c3f767-85d9-442a-9ead-633b67767d9f")
+  )
+  (fp_line
+    (start -2.66 -3.4)
+    (end 23.58 -3.4)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1835f373-85ca-4f03-9d3c-b5b824ce7923")
+  )
+  (fp_line
+    (start -2.66 4.35)
+    (end 23.58 4.35)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "e6edbc5a-33fc-4f9c-8180-ed28c96dfc6c")
+  )
+  (fp_line
+    (start -2.66 5.47)
+    (end -2.66 -5.02)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fa4be5d4-3cec-4114-820e-157aef0a7cc6")
+  )
+  (fp_line
+    (start -0.3 5.47)
+    (end -2.66 5.47)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "95325a55-8427-4afc-9ca6-a6d7fc015734")
+  )
+  (fp_line
+    (start 23.58 -5.02)
+    (end 23.58 5.47)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ea526883-f55f-4322-996b-520251d48c1a")
+  )
+  (fp_line
+    (start 23.58 5.47)
+    (end 0.3 5.47)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "db6ba511-bb93-4f2f-841a-fdbb3899ecd3")
+  )
+  (fp_poly
+    (pts
+      (xy 0 5.47) (xy 0.44 6.08) (xy -0.44 6.08)
+    )
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill yes)
+    (layer "F.SilkS")
+    (uuid "0e07669b-99c1-4491-8dcb-7c0e54e5d279")
+  )
+  (fp_line
+    (start -2.54 -4.9)
+    (end 23.46 -4.9)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "14325407-76de-4b02-b1e8-79a6dc6f7df5")
+  )
+  (fp_line
+    (start -2.54 -3.4)
+    (end 23.46 -3.4)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "046a9e2f-6aa8-4bdc-b5af-bf0e27be44b7")
+  )
+  (fp_line
+    (start -2.54 4.35)
+    (end -2.54 -4.9)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "7580ab41-5a82-41e7-be49-2726f927ad0c")
+  )
+  (fp_line
+    (start -2.54 4.35)
+    (end 23.46 4.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "00204615-eb6b-4a59-be4c-56fcd4ab11b6")
+  )
+  (fp_line
+    (start -1.54 5.35)
+    (end -2.54 4.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "45d9b7c6-e958-4f96-afea-9498bed88502")
+  )
+  (fp_line
+    (start 1.177 -1.403)
+    (end -1.403 1.177)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d9e30e9c-7e74-4f73-a198-eebc3bddb404")
+  )
+  (fp_line
+    (start 1.403 -1.177)
+    (end -1.177 1.403)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "15222c23-3a21-45fc-8e05-0303e969bba0")
+  )
+  (fp_line
+    (start 6.257 -1.403)
+    (end 3.677 1.177)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3dc9972f-3d24-440e-ba6c-59e6443e41d3")
+  )
+  (fp_line
+    (start 6.483 -1.177)
+    (end 3.903 1.403)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "9852c3d1-3fa2-4cab-a2da-d54a6a4d56b5")
+  )
+  (fp_line
+    (start 11.337 -1.403)
+    (end 8.757 1.177)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "6d6a9bf7-5e7b-4ae4-a066-e97c11d169bf")
+  )
+  (fp_line
+    (start 11.563 -1.177)
+    (end 8.983 1.403)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c64f8517-2098-4371-bfa7-5f705da5cee4")
+  )
+  (fp_line
+    (start 16.417 -1.403)
+    (end 13.837 1.177)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "21e5cf4b-4c1c-4273-bcb2-42dbafe66424")
+  )
+  (fp_line
+    (start 16.643 -1.177)
+    (end 14.063 1.403)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a39314d5-9d48-47c3-a6b6-45bcf68f50e0")
+  )
+  (fp_line
+    (start 21.497 -1.403)
+    (end 18.917 1.177)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a3a0d660-e13c-4549-91cc-37adf762b3a7")
+  )
+  (fp_line
+    (start 21.723 -1.177)
+    (end 19.143 1.403)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "960702f7-f28d-4d29-b441-3dd53d52b521")
+  )
+  (fp_line
+    (start 23.46 -4.9)
+    (end 23.46 5.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ab926f46-aae7-4c61-8a10-070438350561")
+  )
+  (fp_line
+    (start 23.46 5.35)
+    (end -1.54 5.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c4e4d9a9-6c72-4900-8f4c-0fbc21362914")
+  )
+  (fp_circle
+    (center 0 0)
+    (end 1.85 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "2cbe67ab-d042-4722-a424-37684d7174e4")
+  )
+  (fp_circle
+    (center 5.08 0)
+    (end 6.93 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "f1ad974b-35a0-4d4c-b27e-b3ac1f3e8be9")
+  )
+  (fp_circle
+    (center 10.16 0)
+    (end 12.01 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "0b94b2a1-49bc-48e7-b612-863dec37902c")
+  )
+  (fp_circle
+    (center 15.24 0)
+    (end 17.09 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "7b7e164b-e503-4782-9d2a-d0366714d4e3")
+  )
+  (fp_circle
+    (center 20.32 0)
+    (end 22.17 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "1f46dea6-ac47-4236-a80f-ce71d68658b6")
+  )
+  (fp_text reference "REF**" (at 10.1600 -2.7000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "TerminalBlock_CUI_TB007-508-05_1x05_P5.08mm_Horizontal" (at 10.1600 2.7000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/TerminalBlock_CUI.3dshapes/TerminalBlock_CUI_TB007-508-05_1x05_P5.08mm_Horizontal.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

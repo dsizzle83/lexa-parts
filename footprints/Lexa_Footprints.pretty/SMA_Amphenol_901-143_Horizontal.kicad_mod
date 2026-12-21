@@ -1,0 +1,316 @@
+(footprint "SMA_Amphenol_901-143_Horizontal"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Amphenol RF 901-143 https://www.amphenolrf.com/library/download/link/link_id/593645/parent/901-143/")
+  (tags "SMA THT Female Jack Horizontal")
+  (attr through_hole)
+  (pad "1" thru_hole roundrect (at 0 0) (size 2.3 2.3) (drill 1.5) (layers "*.Cu" "*.Mask") (roundrect_rratio 0.087))
+  (pad "2" thru_hole circle (at -2.54 -2.54) (size 2.5 2.5) (drill 1.7) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at -2.54 2.54) (size 2.5 2.5) (drill 1.7) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 2.54 -2.54) (size 2.5 2.5) (drill 1.7) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 2.54 2.54) (size 2.5 2.5) (drill 1.7) (layers "*.Cu" "*.Mask"))
+  (fp_line
+    (start -4.3 -12)
+    (end -4.3 4.3)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "0806600d-47cc-4acd-aad3-d9536efa7a4c")
+  )
+  (fp_line
+    (start -4.3 -12)
+    (end 4.3 -12)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "78afc8d7-e072-4fcb-a98b-894fb396ecf4")
+  )
+  (fp_line
+    (start 4.3 4.3)
+    (end -4.3 4.3)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "67aab8cd-e7c3-4c01-a5d5-76b8adcf4870")
+  )
+  (fp_line
+    (start 4.3 4.3)
+    (end 4.3 -12)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "1c4d0439-5488-4ce0-8c94-5bba15abd31c")
+  )
+  (fp_line
+    (start -4.1 -4.1)
+    (end -4.1 4.1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "5d734307-5bbb-4c57-a288-bf2bcd1c3fbb")
+  )
+  (fp_line
+    (start -4.1 -4.1)
+    (end 4.1 -4.1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "b159a817-0f07-45c8-a5e6-722c91be56b1")
+  )
+  (fp_line
+    (start -4.1 0.5)
+    (end -3.6 0)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "750e8f81-5249-4cc7-b5e8-069cc08ef998")
+  )
+  (fp_line
+    (start -4.1 4.1)
+    (end 4.1 4.1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fc7160dd-d210-4b97-893d-9b2153c1559a")
+  )
+  (fp_line
+    (start -3.6 0)
+    (end -4.1 -0.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "5b935491-3823-4bac-85a8-28adcb0d9629")
+  )
+  (fp_line
+    (start 4.1 -4.1)
+    (end 4.1 4.1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "9893849e-8f70-4b79-875f-4b689512f496")
+  )
+  (fp_line
+    (start -3.5 -3.5)
+    (end -3.5 3.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "0f3685b2-e9f6-4f28-bc6f-ed99706dd17f")
+  )
+  (fp_line
+    (start -3.5 -3.5)
+    (end 3.5 -3.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a4df2a99-dd84-4ee6-8691-b706cf217419")
+  )
+  (fp_line
+    (start -3.5 -1)
+    (end -2.5 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ce7f7e16-ae7a-449d-93ca-5e4274f2635e")
+  )
+  (fp_line
+    (start -3.5 3.5)
+    (end 3.5 3.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "00517aca-bf80-4ef1-9baa-2ba9c6c36aa4")
+  )
+  (fp_line
+    (start -3 -9.5)
+    (end 3 -10)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "73347b96-1106-4699-b6a4-db8b17ef2e9e")
+  )
+  (fp_line
+    (start -3 -9)
+    (end 3 -9.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d345df49-88dd-4170-a3df-a54bcd5da019")
+  )
+  (fp_line
+    (start -3 -8.5)
+    (end 3 -9)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d25fea0e-2b99-4140-b22a-1030e9eadd94")
+  )
+  (fp_line
+    (start -3 -8)
+    (end 3 -8.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "6c2c7c7d-a250-469e-840c-f44fa389ddf0")
+  )
+  (fp_line
+    (start -3 -7.5)
+    (end 3 -8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "aa9a3e34-25a5-4aaa-8c31-a11f6f33557c")
+  )
+  (fp_line
+    (start -3 -7)
+    (end 3 -7.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c52715b4-1f9a-4d70-903b-ca37edace003")
+  )
+  (fp_line
+    (start -3 -5.5)
+    (end -3 -3.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "227c622a-6a70-46f5-8ee8-3f8a578bc412")
+  )
+  (fp_line
+    (start -2.5 -11.5)
+    (end -2.5 -5.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "7119739a-234d-4c20-abf3-6b80d30b25b2")
+  )
+  (fp_line
+    (start -2.5 -11.5)
+    (end 2.5 -11.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "23272c98-8ced-4719-beeb-defbaf0de855")
+  )
+  (fp_line
+    (start -2.5 0)
+    (end -3.5 1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d21205dd-f87c-41d2-9340-77ca9935ebe3")
+  )
+  (fp_line
+    (start 2.5 -11.5)
+    (end 2.5 -5.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3210199d-f647-4e2c-b424-fb0bc5b93ad8")
+  )
+  (fp_line
+    (start 3 -5.5)
+    (end -3 -5.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e8bf65fc-c587-499f-9b05-dbac35b04fe2")
+  )
+  (fp_line
+    (start 3 -5.5)
+    (end 3 -3.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b152e4eb-a023-4580-89a8-d9dfb450655b")
+  )
+  (fp_line
+    (start 3.5 -3.5)
+    (end 3.5 3.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "4777678a-345b-4492-bf82-b9e2f7a589c7")
+  )
+  (fp_line
+    (start 4.3 -4.5)
+    (end -4.3 -4.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "Edge.Cuts")
+    (uuid "ed0b81fc-936e-4e7f-9310-3f5dd1f53815")
+  )
+  (fp_text reference "REF**" (at 0.0000 -5.2900 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "SMA_Amphenol_901-143_Horizontal" (at 0.0000 5.2900 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_901-143_Horizontal.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

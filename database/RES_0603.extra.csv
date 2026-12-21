@@ -1,0 +1,2 @@
+Part ID,Description,Value,Tolerance,Power,Voltage,Case,MFG,MPN,LCSC,MPN_Check,ALT_MFG_1,ALT_MPN_1,ALT_Check,Symbol,Footprint,Datasheet,Keywords
+RES 0.015R 1% 1/3W 0603,RES 0.015 OHM 1% 1/3W 0603 CURRENT SENSE,0.015R,1%,1/3W,,0603,Ohmite,LVT06R0150FER,,unverified,,,,Lexa_Symbols:R_US,Lexa_Footprints:R_0603_1608Metric,https://www.ohmite.com/assets/docs/res_lvt.pdf,R res resistor shunt current sense 15mR

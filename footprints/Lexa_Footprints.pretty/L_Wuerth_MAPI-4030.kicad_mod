@@ -1,0 +1,85 @@
+(footprint "L_Wuerth_MAPI-4030"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Inductor, Wuerth, MAPI-4030, 4.1x4.1x3.1mm, (https://www.we-online.com/en/components/products/WE-MAPI?kicad)")
+  (tags "Würth SMT")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.185 0) (size 0.98 3.7) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at 1.185 0) (size 0.98 3.7) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (fp_rect
+    (start -2.3 -2.3)
+    (end 2.3 2.3)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "d4b682b1-11ee-4148-9b86-c91492db3a1a")
+  )
+  (fp_line
+    (start -2.16 -2.16)
+    (end 2.16 -2.16)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "7b732631-f4e7-4971-9705-4b7a0655a95b")
+  )
+  (fp_line
+    (start -2.16 2.16)
+    (end -2.16 -2.16)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "2ddc1e6b-68a9-46eb-89e9-4a31457732b1")
+  )
+  (fp_line
+    (start 2.16 -2.16)
+    (end 2.16 2.16)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "12631549-c10a-4b4d-8c5f-73ef1a16292d")
+  )
+  (fp_line
+    (start 2.16 2.16)
+    (end -2.16 2.16)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c56ab11b-3df3-4444-bccc-ac2809e2847b")
+  )
+  (fp_rect
+    (start -2.05 -2.05)
+    (end 2.05 2.05)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "4f443059-2812-4c13-927d-74a491553c85")
+  )
+  (fp_text reference "REF**" (at 0.0000 -3.1000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_Wuerth_MAPI-4030" (at 0.0000 3.1000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Wuerth_MAPI-4030.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

@@ -1,0 +1,167 @@
+(footprint "SOT-223-3_TabPin2"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "module CMS SOT223 4 pins")
+  (tags "CMS SOT")
+  (attr smd)
+  (pad "1" smd roundrect (at -3.15 -2.3) (size 2 1.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at -3.15 0) (size 2 1.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at 3.15 0) (size 2 3.8) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "3" smd roundrect (at -3.15 2.3) (size 2 1.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (fp_line
+    (start -4.4 -3.6)
+    (end -4.4 3.6)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "f9617b74-33d3-4f10-881b-e8fc1a437bc8")
+  )
+  (fp_line
+    (start -4.4 3.6)
+    (end 4.4 3.6)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "797b5a30-e3d7-43ce-af49-4ee4951ea2c2")
+  )
+  (fp_line
+    (start 4.4 -3.6)
+    (end -4.4 -3.6)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "bd8ae6de-2b1e-47c6-9983-405df21a5aaa")
+  )
+  (fp_line
+    (start 4.4 3.6)
+    (end 4.4 -3.6)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "88b9b5bc-a74c-4aa0-963d-3231cad246a1")
+  )
+  (fp_line
+    (start -1.85 -3.41)
+    (end 1.91 -3.41)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "b43f4de3-59a5-43b7-a5b0-fabfb73b4d9c")
+  )
+  (fp_line
+    (start -1.85 3.41)
+    (end 1.91 3.41)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a355ed8a-ee28-4856-9f22-24563511d20e")
+  )
+  (fp_line
+    (start 1.91 -3.41)
+    (end 1.91 -2.15)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "913f041a-cd51-4645-8a76-920798724885")
+  )
+  (fp_line
+    (start 1.91 3.41)
+    (end 1.91 2.15)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "cfd9dd4c-56cc-4a01-bbf1-405752bf9b94")
+  )
+  (fp_poly
+    (pts
+      (xy -3.13 -3.31) (xy -3.37 -3.64) (xy -2.89 -3.64)
+    )
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill yes)
+    (layer "F.SilkS")
+    (uuid "ce2ca17e-2a8c-44ae-a63f-95a341a50a86")
+  )
+  (fp_line
+    (start -1.85 -2.35)
+    (end -1.85 3.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c035f793-3c6e-4563-942f-fb26aa4f3135")
+  )
+  (fp_line
+    (start -1.85 -2.35)
+    (end -0.85 -3.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "23cf1fe7-9ae1-4ae0-b0bc-0c9d685a2216")
+  )
+  (fp_line
+    (start -1.85 3.35)
+    (end 1.85 3.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "95361faa-ee25-40ed-ad61-577f8fb74fa3")
+  )
+  (fp_line
+    (start -0.85 -3.35)
+    (end 1.85 -3.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ace61000-77e0-4d5f-a20f-744a302cc9e0")
+  )
+  (fp_line
+    (start 1.85 -3.35)
+    (end 1.85 3.35)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "85fcd6fa-2890-4716-9339-b1132e3a7009")
+  )
+  (fp_text reference "REF**" (at 0.0000 -4.3000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "SOT-223-3_TabPin2" (at 0.0000 4.3000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

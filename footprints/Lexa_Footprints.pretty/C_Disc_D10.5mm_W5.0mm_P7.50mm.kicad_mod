@@ -1,0 +1,85 @@
+(footprint "C_Disc_D10.5mm_W5.0mm_P7.50mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "C, Disc series, Radial, pin pitch=7.50mm, diameter*width=10.5*5.0mm^2, Capacitor, http://www.vishay.com/docs/28535/vy2series.pdf")
+  (tags "C Disc series Radial pin pitch 7.50mm diameter 10.5mm width 5.0mm Capacitor")
+  (attr through_hole)
+  (pad "1" thru_hole circle (at 0 0) (size 2 2) (drill 1) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 7.5 0) (size 2 2) (drill 1) (layers "*.Cu" "*.Mask"))
+  (fp_rect
+    (start -1.75 -2.75)
+    (end 9.25 2.75)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "62b4c597-3b1c-4025-9cc2-f5b3b3d95a63")
+  )
+  (fp_line
+    (start -1.62 -2.62)
+    (end 9.12 -2.62)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "b546b98f-e93a-430e-8ede-380cdff4e1c0")
+  )
+  (fp_line
+    (start -1.62 2.62)
+    (end -1.62 -2.62)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "0ee74149-b4fe-4562-98b8-a643a60c6fcc")
+  )
+  (fp_line
+    (start 9.12 -2.62)
+    (end 9.12 2.62)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "61704c74-2c4d-4b22-8a82-90ab7fe26ef9")
+  )
+  (fp_line
+    (start 9.12 2.62)
+    (end -1.62 2.62)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "83d43361-87c8-4cdd-bb9a-4117d8717bd1")
+  )
+  (fp_rect
+    (start -1.5 -2.5)
+    (end 9 2.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "a8842c13-aa13-4199-9aaa-ff2f77777989")
+  )
+  (fp_text reference "REF**" (at 3.7500 -2.5000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "C_Disc_D10.5mm_W5.0mm_P7.50mm" (at 3.7500 2.5000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D10.5mm_W5.0mm_P7.50mm.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

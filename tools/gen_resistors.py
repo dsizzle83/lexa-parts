@@ -40,7 +40,7 @@ CASES = {
     "1206": "1/4W",
     "1210": "1/2W",
 }
-FOOTPRINT = "Resistor_SMD:R_{c}_{m}Metric"
+FOOTPRINT = "Lexa_Footprints:R_{c}_{m}Metric"
 METRIC = {"0201": "0603", "0402": "1005", "0603": "1608", "0805": "2012",
           "1206": "3216", "1210": "3225"}
 
@@ -211,7 +211,7 @@ def main():
                 "ALT_MFG_1": "Stackpole",
                 "ALT_MPN_1": s_mpn,
                 "ALT_Check": stamp if s_hit else "pattern",
-                "Symbol": "Device:R_US",
+                "Symbol": "Lexa_Symbols:R_US",
                 "Footprint": FOOTPRINT.format(c=case, m=METRIC[case]),
                 "Datasheet": clean_datasheet(y_hit[2]) if y_hit else "",
                 "Keywords": f"R res resistor {case} {val}",

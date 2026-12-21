@@ -1,0 +1,65 @@
+(footprint "R_1206_3216Metric"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+  (tags "resistor")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.4625 0) (size 1.125 1.75) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.222222))
+  (pad "2" smd roundrect (at 1.4625 0) (size 1.125 1.75) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.222222))
+  (fp_rect
+    (start -2.28 -1.13)
+    (end 2.28 1.13)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "86e4315d-58a1-4827-97a6-5722e8b590f6")
+  )
+  (fp_line
+    (start -0.727064 -0.91)
+    (end 0.727064 -0.91)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "9d6a7d21-5ad0-4f87-862a-0d4281c80a0b")
+  )
+  (fp_line
+    (start -0.727064 0.91)
+    (end 0.727064 0.91)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "0fbdbfb9-24ac-4f3d-98c1-89cbc9d70188")
+  )
+  (fp_rect
+    (start -1.6 -0.8)
+    (end 1.6 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "2b258359-fcc4-4f98-8c63-bc899b03b851")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1250 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "R_1206_3216Metric" (at 0.0000 2.1250 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

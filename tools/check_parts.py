@@ -60,10 +60,27 @@ def parse(text):
 
 
 @lru_cache(maxsize=None)
+def user_sym_libs():
+    """Nickname -> path for .kicad_sym entries in KiCad's global sym-lib-table (read-only)."""
+    table = Path(os.environ.get("APPDATA", "")) / "kicad" / "10.0" / "sym-lib-table"
+    out = {}
+    if table.exists():
+        for lib in parse(table.read_text(encoding="utf-8"))[1:]:
+            if isinstance(lib, list) and lib[:1] == ["lib"]:
+                d = {c[0]: c[1] for c in lib[1:] if isinstance(c, list) and len(c) > 1}
+                uri = d.get("uri", "").replace("${KICAD10_SYMBOL_DIR}", str(SYM_DIR))
+                if d.get("type") == "KiCad" and uri.endswith(".kicad_sym") and "${" not in uri:
+                    out[d["name"]] = Path(uri)
+    return out
+
+
+@lru_cache(maxsize=None)
 def symbol_lib(lib):
     """name -> symbol node for one library (single file or KiCad 10 .kicad_symdir)."""
     if lib in LOCAL_SYM:
         files = [LOCAL_SYM[lib]]
+    elif lib in user_sym_libs():
+        files = [user_sym_libs()[lib]]
     elif (SYM_DIR / f"{lib}.kicad_symdir").is_dir():
         files = sorted((SYM_DIR / f"{lib}.kicad_symdir").glob("*.kicad_sym"))
     else:
@@ -109,15 +126,28 @@ def symbol_pins(ref):
     return pins
 
 
+def footprint_path(ref):
+    lib, _, name = ref.partition(":")
+    return LOCAL_FP.get(lib, FP_DIR / f"{lib}.pretty") / f"{name}.kicad_mod"
+
+
 @lru_cache(maxsize=None)
 def footprint_pads(ref):
-    lib, _, name = ref.partition(":")
-    base = LOCAL_FP.get(lib, FP_DIR / f"{lib}.pretty")
-    path = base / f"{name}.kicad_mod"
+    path = footprint_path(ref)
     if not path.exists():
         return None
     root = parse(path.read_text(encoding="utf-8"))
     return [c[1] for c in root if isinstance(c, list) and c[:1] == ["pad"]]
+
+
+# Every part uses Lexa_Symbols / Lexa_Footprints. These stock footprints have features
+# Konnect cannot write (slot drills, per-pad mask margins, keep-out zones), so they stay
+# KiCad references until they can be re-created.
+STOCK_FP_ALLOWED = {
+    "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "Package_LGA:Nordic_nRF9151-LAxx_LGA-80-33EP_12.1x11.1mm_P0.5mm",
+    "Button_Switch_SMD:SW_SPST_SKQG_WithoutStem",
+}
 
 
 def main():
@@ -125,11 +155,16 @@ def main():
     only = set(sys.argv[1:])
     if not SYM_DIR.is_dir() or not FP_DIR.is_dir():
         sys.exit(f"KiCad libraries not found under {KICAD}; set KICAD_SHARE")
-    pairs, errors = {}, []
+    pairs, errors, ids = {}, [], set()
     for p in sorted(DB.glob("*.csv")):
         table = p.name.split(".")[0]
         if only and table not in only:
             continue
+        with p.open(newline="", encoding="utf-8-sig") as f:
+            raw = [x for x in csv.reader(f) if x]
+        for n, x in enumerate(raw[1:], start=2):
+            if len(x) != len(raw[0]):
+                errors.append(f"{p.name} line {n}: {len(x)} columns, expected {len(raw[0])} (unquoted comma?)")
         with p.open(newline="", encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
                 where = f"{p.name}: {r['Part ID']}"
@@ -139,12 +174,26 @@ def main():
                 if not r["Footprint"] and r.get("Exclude_Board") != "1":
                     errors.append(f"{where}: no Footprint (allowed only with Exclude_Board=1)")
                 pairs.setdefault((r["Symbol"], r["Footprint"]), []).append(where)
+                ids.add(r["Part ID"])
+                if not r["Symbol"].startswith("Lexa_Symbols:"):
+                    errors.append(f"{where}: symbol {r['Symbol']!r} is not in Lexa_Symbols")
+                fp = r["Footprint"]
+                if fp and not fp.startswith("Lexa_Footprints:") and fp not in STOCK_FP_ALLOWED:
+                    errors.append(f"{where}: footprint {fp!r} is not in Lexa_Footprints")
                 ds = r.get("Datasheet", "").lower()
                 if "lcsc" in ds or "jlcpcb" in ds:
                     errors.append(f"{where}: distributor datasheet link {r['Datasheet']}")
                 for col in ("Exclude_BOM", "Exclude_Board"):
                     if r.get(col, "") not in ("", "0", "1"):
                         errors.append(f"{where}: {col} must be 0/1, got {r[col]!r}")
+    alt_file = DB / "overlays" / "alternates.csv"
+    if alt_file.exists() and not only:
+        with alt_file.open(newline="", encoding="utf-8-sig") as f:
+            for n, r in enumerate(csv.DictReader(f), start=2):
+                if r["Part ID"] not in ids:
+                    errors.append(f"overlays/alternates.csv line {n}: unknown Part ID {r['Part ID']!r}")
+                if not r["MFG"] or not r["MPN"]:
+                    errors.append(f"overlays/alternates.csv line {n}: MFG and MPN required")
     for (sym, fp), used in sorted(pairs.items()):
         first = f"{used[0]}" + (f" (+{len(used) - 1} more)" if len(used) > 1 else "")
         pins = symbol_pins(sym)

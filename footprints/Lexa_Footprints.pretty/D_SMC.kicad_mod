@@ -1,0 +1,193 @@
+(footprint "D_SMC"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Diode SMC (DO-214AB)")
+  (tags "Diode SMC (DO-214AB)")
+  (attr smd)
+  (pad "1" smd roundrect (at -3.4 0 90) (size 3.3 2.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1))
+  (pad "2" smd roundrect (at 3.4 0 90) (size 3.3 2.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1))
+  (fp_line
+    (start -4.9 -3.35)
+    (end 4.9 -3.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "4e353330-a5f0-4dd8-ba51-764de91f587b")
+  )
+  (fp_line
+    (start -4.9 3.35)
+    (end -4.9 -3.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "d678b297-9783-42a9-929a-d09bf024d166")
+  )
+  (fp_line
+    (start 4.9 -3.35)
+    (end 4.9 3.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "109f50f7-df6d-4e76-94da-96c61c9ce0db")
+  )
+  (fp_line
+    (start 4.9 3.35)
+    (end -4.9 3.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "78436fb9-8a9d-4644-a03d-99c285254622")
+  )
+  (fp_line
+    (start -4.91 -3.25)
+    (end 3.6 -3.25)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "3fcb3e2e-e14d-4432-afb7-328ae48ac5ba")
+  )
+  (fp_line
+    (start -4.91 3.25)
+    (end -4.91 -3.25)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "479d58d8-b13a-4919-8fa2-d776a5c656e2")
+  )
+  (fp_line
+    (start -4.91 3.25)
+    (end 3.6 3.25)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "acca85ae-8037-48e9-9e81-4d94e8ab70e7")
+  )
+  (fp_line
+    (start -3.55 3.1)
+    (end -3.55 -3.1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "1e2fdbef-0ed9-4a9b-a948-d41d8bd22d96")
+  )
+  (fp_line
+    (start -0.64944 -0.79908)
+    (end -0.64944 0.80112)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "8d070ca0-a8c4-4569-abf3-240d59a9e4a2")
+  )
+  (fp_line
+    (start -0.64944 0.00102)
+    (end -1.55114 0.00102)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "cdbf70ee-7f10-49a7-9007-97930df6e3df")
+  )
+  (fp_line
+    (start -0.64944 0.00102)
+    (end 0.50118 -0.79908)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "44e23add-25f6-4116-ab58-077319003991")
+  )
+  (fp_line
+    (start -0.64944 0.00102)
+    (end 0.50118 0.75032)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "08c39370-b09a-46d3-9e8e-f77e0a92f718")
+  )
+  (fp_line
+    (start 0.50118 0.00102)
+    (end 1.4994 0.00102)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "43f9a078-bb6c-45cf-b36c-5a85cecd812f")
+  )
+  (fp_line
+    (start 0.50118 0.75032)
+    (end 0.50118 -0.79908)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "679f0e53-d4f6-4df5-a667-64b47ff619d6")
+  )
+  (fp_line
+    (start 3.55 -3.1)
+    (end -3.55 -3.1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "26555dfa-4baf-4ece-bef1-4383a3890467")
+  )
+  (fp_line
+    (start 3.55 -3.1)
+    (end 3.55 3.1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "fe41c729-b307-4ca6-b675-4f85dd14da6e")
+  )
+  (fp_line
+    (start 3.55 3.1)
+    (end -3.55 3.1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "dba3d987-55a7-47b4-92c4-931839b47968")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.9000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "D_SMC" (at 0.0000 2.9000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMC.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

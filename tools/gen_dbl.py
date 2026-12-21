@@ -25,6 +25,9 @@ def field(col, on_add=False, chooser=True):
 # ALT_Check and Notes stay in the CSVs as library records but are deliberately not mapped.
 TRAILER = [field("MFG"), field("MPN"),
            field("ALT_MFG_1", chooser=False), field("ALT_MPN_1", chooser=False),
+           # filled from database/overlays/alternates.csv by build_db.py (every table has them)
+           field("ALT_MFG_2", chooser=False), field("ALT_MPN_2", chooser=False),
+           field("ALT_MFG_3", chooser=False), field("ALT_MPN_3", chooser=False),
            field("Datasheet", chooser=False)]
 
 
@@ -85,7 +88,8 @@ def main():
         with p.open(newline="", encoding="utf-8-sig") as f:
             header = next(csv.reader(f))
         flds = CLASSES[cls]
-        missing = [f["column"] for f in flds if f["column"] not in header]
+        overlay = {f"ALT_{k}_{n}" for k in ("MFG", "MPN") for n in (2, 3)}
+        missing = [f["column"] for f in flds if f["column"] not in header and f["column"] not in overlay]
         if missing:
             raise SystemExit(f"{p.name}: columns {missing} are mapped for class {cls} but missing")
         libs.append({

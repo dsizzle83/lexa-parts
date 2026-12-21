@@ -6,14 +6,21 @@ description: Add, find or update parts in the user's Lexa parts library (the lex
 # Lexa parts library
 
 The library is a KiCad **database library**: each part is a row in a CSV, built into
-SQLite and read by KiCad through ODBC. Parts point at stock KiCad symbols and footprints, or
-at the repo's own `Lexa_Symbols` / `Lexa_Footprints` libraries; the rows carry the BOM data.
-The user wants to move away from the KiCad standard library over time: new custom symbols and
-footprints go in Lexa_Symbols / Lexa_Footprints (via Konnect only), never into other libraries.
+SQLite and read by KiCad through ODBC. Every row's Symbol is in `Lexa_Symbols` and its
+Footprint in `Lexa_Footprints` (the repo's own libraries); the rows carry the BOM data.
+The repo does not use the KiCad standard library. A part that needs a stock symbol/footprint
+gets a copy first: `python tools/fp_payload.py payload <Lib:Name> out.json` /
+`python tools/sym_payload.py payload <Lib:Name> <NewName> out.json`, make the listed Konnect
+calls verbatim, then `... compare <source> <copy>` must print `same`. Only three stock
+footprints Konnect cannot write are allowed (listed in `tools/check_parts.py`).
+Create or change symbols/footprints via Konnect only, never by editing the files.
 
 - Repo: `D:\lexa-parts` (GitHub `dsizzle83/lexa-parts`, **public**)
-- KiCad library nickname: `Lexa_Parts` (type Database); one sub-library per table,
-  e.g. `Lexa_Parts - RES 0603`
+- KiCad library nickname: `lexa-parts` (type Database); one sub-library per table,
+  e.g. `lexa-parts:RES 0603/<Part ID>`. Konnect cannot read database libraries: to place a
+  part on a schematic use `python tools/place_part.py "<Part ID>"` (or `--find <words>`),
+  then Konnect `add_schematic_component(lib_id)` / `replace_component(new_lib_id)` and
+  `edit_schematic_component(footprint, value, fields, field_placements hide=true)`.
 - Conventions in full: `docs/part-conventions.md`
 
 ## Files and tools (run from `D:\lexa-parts`)
@@ -24,6 +31,8 @@ footprints go in Lexa_Symbols / Lexa_Footprints (via Konnect only), never into o
 | `database/<TABLE>.extra.csv` | Hand-added rows for a generated table. Survive regeneration. |
 | `database/<CLASS>.csv` (IC, CONN, ..., RES_AXIAL, RES_1216, CAP_SMD, CAP_THT) | Hand-curated tables, rows appended directly. |
 | `symbols/Lexa_Symbols.kicad_sym`, `footprints/Lexa_Footprints.pretty` | Own symbols/footprints (Konnect only). `3dmodels/` is local, not committed. |
+| `database/overlays/alternates.csv` | Extra alternates (Part ID, MFG, MPN, Source, Notes) for any row, incl. generated tables; built into ALT_MFG_2/ALT_MPN_2, ALT_MFG_3/ALT_MPN_3 (max 2 per part). Use for an alternate a project BOM already uses. Only equal-or-better drop-ins. |
+| `tools/place_part.py` | Prints a row's lib_id, footprint, value and fields for placing with Konnect. |
 | `tools/check_parts.py` | Checks every row: symbol and footprint exist, pins match pads, no distributor datasheet links. Run before committing. |
 | `tools/catalog.py` | Read-only lookup in the JLCPCB catalog snapshot: `mpn <MPN...>`, `search <words...> [--limit N]`, `info`. |
 | `tools/add_part.py` | Adds one row (to `<TABLE>.extra.csv` for generated tables, else to `<TABLE>.csv`) after checks (table exists, known columns, Part ID and MPN unique; MPN may be empty only with Exclude_BOM=1). `--tables` lists tables and columns. |
@@ -89,8 +98,8 @@ asks for that specific change.
 - **Power by case:** 0201 1/20W, 0402 1/16W, 0603 1/10W, 0805 1/8W, 1206 1/4W, 1210 1/2W.
   Voltage from the catalog (0201 25V, 0402 50V, 0603 75V, 0805 150V, 1206/1210 200V).
 - **Columns:** Part ID, Description, Value, Tolerance, Power, Voltage, Case, MFG, MPN, LCSC,
-  MPN_Check, ALT_MFG_1, ALT_MPN_1, ALT_Check, Symbol (`Device:R_US`),
-  Footprint (`Resistor_SMD:R_<case>_<metric>Metric`), Datasheet, Keywords.
+  MPN_Check, ALT_MFG_1, ALT_MPN_1, ALT_Check, Symbol (`Lexa_Symbols:R_US`),
+  Footprint (`Lexa_Footprints:R_<case>_<metric>Metric`), Datasheet, Keywords.
 - **Shown on the schematic:** Value, Tolerance, Case. Power, Voltage, MFG, MPN, ALT_MFG_1,
   ALT_MPN_1 and Datasheet are hidden fields.
 - **Library records only:** LCSC, MPN_Check and ALT_Check stay in the CSVs but are **never**
@@ -109,7 +118,7 @@ asks for that specific change.
 All capacitors share one column set, with Type (`Ceramic`, `Aluminum electrolytic`,
 `Supercapacitor`, ...), ESR and Lifetime. Non-ceramics go in `CAP_SMD` / `CAP_THT`:
 Part ID `CAP 100uF 25V AL 20% SMD-6.3x7.7`, `CAP 1F 2.7V EDLC -10+30% RAD-8x14`
-(codes AL, POLY, TA, EDLC; case `SMD-<dia>x<h>` / `RAD-<dia>x<len>`), symbol `Device:C_Polarized`.
+(codes AL, POLY, TA, EDLC; case `SMD-<dia>x<h>` / `RAD-<dia>x<len>`), symbol `Lexa_Symbols:C_Polarized`.
 
 Ceramics:
 
@@ -120,8 +129,8 @@ Ceramics:
 - **Part ID:** `CAP <value> <voltage> <dielectric> <tolerance> <case>`, e.g. `CAP 100nF 50V X7R 10% 0603`.
 - **Description:** `CAP CER <VALUE> <voltage> <dielectric> <tolerance> <case>`, e.g. `CAP CER 100NF 50V X7R 10% 0603`.
 - **Value notation:** pF below 1nF, nF below 1uF, then uF: `4.7pF`, `100pF`, `10nF`, `100nF`, `1uF`, `22uF`. Voltages above 999V as `1kV`.
-- **Columns:** as resistors, with Dielectric instead of Power. Symbol `Device:C`,
-  footprint `Capacitor_SMD:C_<case>_<metric>Metric`.
+- **Columns:** as resistors, with Dielectric instead of Power. Symbol `Lexa_Symbols:C`,
+  footprint `Lexa_Footprints:C_<case>_<metric>Metric`.
 - **Shown on the schematic:** Value, Voltage, Dielectric, Case. LCSC, MPN_Check and ALT_Check
   are library records only, as for resistors.
 

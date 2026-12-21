@@ -1,0 +1,273 @@
+(footprint "D_SOD-923"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF#page=4")
+  (tags "Diode SOD923")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.42 0 180) (size 0.36 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at 0.42 0 180) (size 0.36 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (fp_line
+    (start -0.75 -0.28)
+    (end -0.75 0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "f3861c1c-66c5-41ed-a600-adaacad73754")
+  )
+  (fp_line
+    (start -0.75 0.28)
+    (end -0.55 0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "ede41ad6-055b-4b43-b65b-3540f1709f2b")
+  )
+  (fp_line
+    (start -0.55 -0.45)
+    (end 0.55 -0.45)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "1e3526e6-53b3-45fe-88b9-5b5f50e7ffbf")
+  )
+  (fp_line
+    (start -0.55 -0.28)
+    (end -0.75 -0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "872b7489-2fc3-43a3-828e-36deb602a55b")
+  )
+  (fp_line
+    (start -0.55 -0.28)
+    (end -0.55 -0.45)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "1bf2dd64-c1f3-4bba-b029-66878c3c1558")
+  )
+  (fp_line
+    (start -0.55 0.45)
+    (end -0.55 0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "0c64143a-00b9-4908-9976-643067a60bc4")
+  )
+  (fp_line
+    (start 0.55 -0.45)
+    (end 0.55 -0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "70b6fc5e-a5c8-44dd-8bd1-75eb9cf32fac")
+  )
+  (fp_line
+    (start 0.55 -0.28)
+    (end 0.75 -0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "db8eb602-cae9-42c7-b7fc-c7d97d4728f1")
+  )
+  (fp_line
+    (start 0.55 0.28)
+    (end 0.55 0.45)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2083987f-7370-462c-a05d-5cbf0826ecc8")
+  )
+  (fp_line
+    (start 0.55 0.45)
+    (end -0.55 0.45)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "21dd2dc4-0a8a-4912-bf8a-5af64213efc3")
+  )
+  (fp_line
+    (start 0.75 -0.28)
+    (end 0.75 0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "03dee609-edc9-464b-96c9-efd8a4032653")
+  )
+  (fp_line
+    (start 0.75 0.28)
+    (end 0.55 0.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "433f58e7-3304-4550-aae0-f1c0b8967885")
+  )
+  (fp_line
+    (start -0.86 -0.4)
+    (end -0.86 0.4)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a79329d4-80a0-4d20-8824-72c5aa4d9eb5")
+  )
+  (fp_line
+    (start 0.5 -0.4)
+    (end -0.86 -0.4)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "94575bbd-9d62-48e7-8dd7-8f048356ffeb")
+  )
+  (fp_line
+    (start 0.5 0.4)
+    (end -0.86 0.4)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "45bb920d-57d6-406b-b4e0-eca3cadfbe48")
+  )
+  (fp_line
+    (start -0.4 -0.3)
+    (end 0.4 -0.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "abf23457-d327-48bb-bfcf-014a5b4ee909")
+  )
+  (fp_line
+    (start -0.4 0.3)
+    (end -0.4 -0.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b7f32af1-dc8e-4902-9d3b-8fce62141f99")
+  )
+  (fp_line
+    (start -0.15 0)
+    (end -0.25 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "be7d4c7e-a2f2-4f14-acf3-e76a4f27387e")
+  )
+  (fp_line
+    (start -0.15 0)
+    (end 0.15 0.2)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ca64a07d-6e52-45e7-a5b0-0b6c96b00084")
+  )
+  (fp_line
+    (start -0.15 0.2)
+    (end -0.15 -0.2)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "0966b013-a7df-463b-9dc3-8a7543308c90")
+  )
+  (fp_line
+    (start 0.15 -0.2)
+    (end -0.15 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "aee26325-44c3-460d-8505-3f874e6efb78")
+  )
+  (fp_line
+    (start 0.15 0)
+    (end 0.25 0)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "75779d25-37f7-44d8-a425-479ce8b7af0d")
+  )
+  (fp_line
+    (start 0.15 0.2)
+    (end 0.15 -0.2)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "86a4582c-554a-4a27-908d-b343f52ac8ef")
+  )
+  (fp_line
+    (start 0.4 -0.3)
+    (end 0.4 0.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "316a6e06-5bf1-460a-a3cc-d33b18366331")
+  )
+  (fp_line
+    (start 0.4 0.3)
+    (end -0.4 0.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3371514c-2c2b-4477-b4b4-1cd6c86e6b43")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.3750 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "D_SOD-923" (at 0.0000 1.3750 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

@@ -1,0 +1,2 @@
+Part ID,Description,Value,Voltage,Dielectric,Tolerance,Case,Type,ESR,Lifetime,MFG,MPN,LCSC,MPN_Check,ALT_MFG_1,ALT_MPN_1,ALT_Check,Symbol,Footprint,Datasheet,Keywords
+CAP 4.7uF 50V X7R 10% 0805,CAP CER 4.7UF 50V X7R 10% 0805,4.7uF,50V,X7R,10%,0805,Ceramic,,,Murata,GRM21BZ71H475KE15L,,,,,,Lexa_Symbols:C,Lexa_Footprints:C_0805_2012Metric,,C cap capacitor ceramic MLCC X7R 0805 4.7uF

@@ -1,0 +1,248 @@
+(footprint "U.FL_Hirose_U.FL-R-SMT-1"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Hirose U.FL-R-SMT-1(01) coaxial receptacle, vertical. Pads per Hirose U.FL catalog recommended PCB pattern (signal 1.0x1.05, GND 2x 2.2x1.05). Hirose: no conductive traces between GND pads under the body (keep-out not drawn; add a copper keep-out on the board).")
+  (tags "Hirose U.FL Coaxial RF")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.525 0) (size 1.05 1) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at 0 -1.475) (size 2.2 1.05) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2380952381))
+  (pad "2" smd roundrect (at 0 1.475) (size 2.2 1.05) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2380952381))
+  (fp_poly
+    (pts
+      (xy 1.6 -1.8) (xy 1.8 -1.8) (xy 1.8 1.8) (xy 1.6 1.8) (xy 1.6 2.5) (xy -1.6 2.5) (xy -1.6 1.8)
+      (xy -1.8 1.8) (xy -1.8 1) (xy -2.55 1) (xy -2.55 -1) (xy -1.8 -1) (xy -1.8 -1.8) (xy -1.6 -1.8)
+      (xy -1.6 -2.5) (xy 1.6 -2.5)
+    )
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "39ef6849-b03c-420b-bd6e-1e50f3a7cafa")
+  )
+  (fp_line
+    (start -1.36 -1.4)
+    (end -1.36 -0.76)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ca1cb2c1-0a2d-4782-b6af-7a153d8de7fd")
+  )
+  (fp_line
+    (start -1.36 -0.76)
+    (end -1.99 -0.76)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "4f17dcb6-dcfb-4cab-ad66-01c3621c7917")
+  )
+  (fp_line
+    (start -1.36 1.4)
+    (end -1.36 0.76)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c15e6b8f-1cfb-4060-9f1a-ce1654140743")
+  )
+  (fp_line
+    (start 1.36 -1.35)
+    (end 1.36 1.35)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "f8f600af-464e-4157-80e6-5cbef900975b")
+  )
+  (fp_line
+    (start -1.55 0.3)
+    (end -1.55 -0.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ac677979-63ae-4fd2-974e-62b073593b63")
+  )
+  (fp_line
+    (start -1.55 0.3)
+    (end -1.3 0.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "386e8078-bd92-41c3-b04e-0c8417b0c3ac")
+  )
+  (fp_line
+    (start -1.4 -0.3)
+    (end -1.55 -0.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b4791cbb-2c59-4dd0-ad2c-b59c7fad19cd")
+  )
+  (fp_line
+    (start -1.4 -0.3)
+    (end -1.3 -0.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "1a97392a-754b-4c5a-8d51-eaa80bbc85dc")
+  )
+  (fp_line
+    (start -1.3 -0.3)
+    (end -1.3 -1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "fc8559bd-439d-4f6a-97dd-c4eec96bd8b2")
+  )
+  (fp_line
+    (start -1.3 0.3)
+    (end -1.3 1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "66f579f5-155b-4412-b5d7-faa2919b876f")
+  )
+  (fp_line
+    (start -0.9 -1.5)
+    (end -0.9 -1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "73a67764-2c7b-4913-beb7-b5ad60980f7f")
+  )
+  (fp_line
+    (start -0.9 -1.5)
+    (end 0.9 -1.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "8d312612-e95e-4983-8fa5-443103de6434")
+  )
+  (fp_line
+    (start -0.9 -1.3)
+    (end -1.3 -1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "0e619797-00cd-4c37-a510-37c72d179981")
+  )
+  (fp_line
+    (start -0.9 1.3)
+    (end -1.3 1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "36c15755-26cb-4a17-8025-f77913dad9dc")
+  )
+  (fp_line
+    (start -0.9 1.5)
+    (end -0.9 1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "391bc14f-3052-44f8-8aaf-0eb2063295e0")
+  )
+  (fp_line
+    (start -0.9 1.5)
+    (end 0.9 1.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d04d4b84-1ca6-4ab1-92bf-2b8723a8fbd6")
+  )
+  (fp_line
+    (start 0.9 -1.5)
+    (end 0.9 -1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "11adca1e-4db8-4c8c-bfcf-346686a1058e")
+  )
+  (fp_line
+    (start 0.9 1.5)
+    (end 0.9 1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "34d1fca9-e758-47b7-86a5-2b605236b074")
+  )
+  (fp_line
+    (start 1.3 -1.3)
+    (end 0.9 -1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3e0c07a0-cada-433c-bef6-30bf25a22210")
+  )
+  (fp_line
+    (start 1.3 -1.3)
+    (end 1.3 1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "de1dc366-98be-402c-b3e7-2c1d7dfbec80")
+  )
+  (fp_line
+    (start 1.3 1.3)
+    (end 0.9 1.3)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d77547cb-5608-4b13-83ba-07c581a7737c")
+  )
+  (fp_text reference "REF**" (at -0.4750 -3.2500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "U.FL_Hirose_U.FL-R-SMT-1" (at -0.4750 3.2500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

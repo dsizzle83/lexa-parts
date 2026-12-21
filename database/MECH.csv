@@ -1,3 +1,4 @@
 Part ID,Description,Value,Type,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
-MECH HOLE M3 + STANDOFF 10mm,M3 MOUNTING HOLE WITH M3X10MM F-F STEEL HEX STANDOFF IN BOM,M3,Standoff,M3,Wurth Elektronik,970100321,,,Mechanical:MountingHole_Pad,MountingHole:MountingHole_3.2mm_M3_Pad_Via,,mounting hole standoff spacer M3,0,0,Places the plated M3 hole; the BOM line is the standoff
-MECH HOLE M3,M3 MOUNTING HOLE NPTH (NOT IN BOM),M3,Mounting hole,M3,,,,,Mechanical:MountingHole,MountingHole:MountingHole_3.2mm_M3,,mounting hole M3,1,0,
+MECH HOLE M3 + STANDOFF 10mm,M3 MOUNTING HOLE WITH M3X10MM F-F STEEL HEX STANDOFF IN BOM,M3,Standoff,M3,Wurth Elektronik,970100321,,,Lexa_Symbols:MountingHole_Pad,Lexa_Footprints:MountingHole_3.2mm_M3_Pad_Via,,mounting hole standoff spacer M3,0,0,Places the plated M3 hole; the BOM line is the standoff
+MECH HOLE M3,M3 MOUNTING HOLE NPTH (NOT IN BOM),M3,Mounting hole,M3,,,,,Lexa_Symbols:MountingHole,Lexa_Footprints:MountingHole_3.2mm_M3,,mounting hole M3,1,0,
+MECH HOLE M3 PAD,M3 MOUNTING HOLE PLATED PAD,M3,Mounting hole,M3,,,,,Lexa_Symbols:MountingHole_Pad,Lexa_Footprints:MountingHole_3.2mm_M3_Pad,,mounting hole plated pad M3 ground,1,0,Plated hole with pad 1 for chassis/earth connection

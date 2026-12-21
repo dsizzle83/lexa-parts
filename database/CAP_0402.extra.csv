@@ -1,0 +1,2 @@
+Part ID,Description,Value,Voltage,Dielectric,Tolerance,Case,Type,ESR,Lifetime,MFG,MPN,LCSC,MPN_Check,ALT_MFG_1,ALT_MPN_1,ALT_Check,Symbol,Footprint,Datasheet,Keywords
+CAP 100nF 100V X5R 10% 0402,CAP CER 100NF 100V X5R 10% 0402,100nF,100V,X5R,10%,0402,Ceramic,,,Murata,GRM155R62A104KE14D,,,,,,Lexa_Symbols:C,Lexa_Footprints:C_0402_1005Metric,,C cap capacitor ceramic MLCC X5R 0402 100nF

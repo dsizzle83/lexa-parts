@@ -1,0 +1,240 @@
+(footprint "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "DFN, 10 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/lt3471.pdf#page=15)")
+  (tags "DFN NoLead")
+  (attr smd)
+  (pad "" smd roundrect (at -0.41 -0.595) (size 0.67 0.96) (layers "F.Paste") (roundrect_rratio 0.25))
+  (pad "" smd roundrect (at -0.41 0.595) (size 0.67 0.96) (layers "F.Paste") (roundrect_rratio 0.25))
+  (pad "" smd roundrect (at 0.41 -0.595) (size 0.67 0.96) (layers "F.Paste") (roundrect_rratio 0.25))
+  (pad "" smd roundrect (at 0.41 0.595) (size 0.67 0.96) (layers "F.Paste") (roundrect_rratio 0.25))
+  (pad "1" smd roundrect (at -1.45 -1) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at -1.45 -0.5) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "3" smd roundrect (at -1.45 0) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "4" smd roundrect (at -1.45 0.5) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "5" smd roundrect (at -1.45 1) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "6" smd roundrect (at 1.45 1) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "7" smd roundrect (at 1.45 0.5) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "8" smd roundrect (at 1.45 0) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "9" smd roundrect (at 1.45 -0.5) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "10" smd roundrect (at 1.45 -1) (size 0.85 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "11" smd rect (at 0 0) (size 1.65 2.38) (property pad_prop_heatsink) (layers "F.Cu" "F.Mask") (zone_connect 2))
+  (fp_line
+    (start -2.13 -1.38)
+    (end -1.75 -1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "bd1ed405-9343-4c85-861d-d813ed11395e")
+  )
+  (fp_line
+    (start -2.13 1.38)
+    (end -2.13 -1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "04ad2534-d53a-47a0-94cb-99683d76baa7")
+  )
+  (fp_line
+    (start -1.75 -1.75)
+    (end 1.75 -1.75)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "735ac9b0-177e-427b-b8a5-59154037c54f")
+  )
+  (fp_line
+    (start -1.75 -1.38)
+    (end -1.75 -1.75)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "cdf4a585-646b-4971-8bf3-53756f668d19")
+  )
+  (fp_line
+    (start -1.75 1.38)
+    (end -2.13 1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "fc62fa63-14ef-4b1a-a5fd-badca82a75d6")
+  )
+  (fp_line
+    (start -1.75 1.75)
+    (end -1.75 1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "8d7eb92a-3bb7-4335-92f8-9e5e6fcbd973")
+  )
+  (fp_line
+    (start 1.75 -1.75)
+    (end 1.75 -1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "62dc73c0-c267-4f1a-aafd-46f52e22f2ff")
+  )
+  (fp_line
+    (start 1.75 -1.38)
+    (end 2.13 -1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "88f78f61-f390-42d9-aadc-29bbd6645da2")
+  )
+  (fp_line
+    (start 1.75 1.38)
+    (end 1.75 1.75)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "992b5dc0-57d7-4f31-b78f-a82f8b6fc294")
+  )
+  (fp_line
+    (start 1.75 1.75)
+    (end -1.75 1.75)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "70d99782-9a8e-47de-9cda-4ec19fab670a")
+  )
+  (fp_line
+    (start 2.13 -1.38)
+    (end 2.13 1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "ee8c3999-3a0e-46c6-a42e-0e58f552f7f1")
+  )
+  (fp_line
+    (start 2.13 1.38)
+    (end 1.75 1.38)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "4b63087e-2011-4310-b166-9500f3d41d60")
+  )
+  (fp_line
+    (start -1.61 -1.61)
+    (end 1.61 -1.61)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "31bf1bf8-c6ff-4b38-bc5b-66cfd415af9c")
+  )
+  (fp_line
+    (start -1.61 -1.385)
+    (end -1.61 -1.61)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "78ccfb7c-6dc6-4875-abad-a88846c7e4a1")
+  )
+  (fp_line
+    (start -1.61 1.61)
+    (end -1.61 1.385)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c80cde70-8f71-41f6-bcbc-1d90e93dbfea")
+  )
+  (fp_line
+    (start 1.61 -1.61)
+    (end 1.61 -1.385)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "406d7774-83fb-45f7-985f-151ff1e9616d")
+  )
+  (fp_line
+    (start 1.61 1.385)
+    (end 1.61 1.61)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fdadf4e8-8ff9-41fd-a574-329cf27a4938")
+  )
+  (fp_line
+    (start 1.61 1.61)
+    (end -1.61 1.61)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a1111e3c-b48a-4e4b-9b51-bc7bc398337c")
+  )
+  (fp_poly
+    (pts
+      (xy -2.14 -1) (xy -2.47 -0.76) (xy -2.47 -1.24)
+    )
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill yes)
+    (layer "F.SilkS")
+    (uuid "8c624566-99bf-4bae-9e1b-0319424470a5")
+  )
+  (fp_poly
+    (pts
+      (xy -0.75 -1.5) (xy 1.5 -1.5) (xy 1.5 1.5) (xy -1.5 1.5) (xy -1.5 -0.75)
+    )
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "bc336fce-8b26-40db-a339-5eb731e36ff6")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.4400 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm" (at 0.0000 2.4400 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

@@ -1,0 +1,238 @@
+(footprint "Molex_PicoBlade_53047-0410_1x04_P1.25mm_Vertical"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Molex PicoBlade Connector System, 53047-0410, 4 Pins per row (http://www.molex.com/pdm_docs/sd/530470610_sd.pdf)")
+  (tags "connector Molex PicoBlade vertical")
+  (attr through_hole)
+  (pad "1" thru_hole roundrect (at 0 0) (size 0.8 1.3) (drill 0.5) (layers "*.Cu" "*.Mask") (roundrect_rratio 0.25))
+  (pad "2" thru_hole oval (at 1.25 0) (size 0.8 1.3) (drill 0.5) (layers "*.Cu" "*.Mask"))
+  (pad "3" thru_hole oval (at 2.5 0) (size 0.8 1.3) (drill 0.5) (layers "*.Cu" "*.Mask"))
+  (pad "4" thru_hole oval (at 3.75 0) (size 0.8 1.3) (drill 0.5) (layers "*.Cu" "*.Mask"))
+  (fp_rect
+    (start -2 -2.56)
+    (end 5.75 1.65)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "8cc73bdb-6a9a-431d-a974-3d339da9ee95")
+  )
+  (fp_line
+    (start -1.9 1.55)
+    (end -1.9 0.55)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a6ded06a-c686-4908-8319-755fb0dd2c75")
+  )
+  (fp_line
+    (start -1.9 1.55)
+    (end -0.9 1.55)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "261645bb-238c-42e4-92d8-4dfa59c9d4c2")
+  )
+  (fp_line
+    (start -1.3 -0.8)
+    (end -1.1 -0.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "9f96212a-735c-4216-9783-c7b3d32eeff5")
+  )
+  (fp_line
+    (start -1.3 0)
+    (end -1.3 -0.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1aed191e-b1a6-4be6-98bf-95a78777bc2b")
+  )
+  (fp_line
+    (start -1.1 -1.65)
+    (end 1.875 -1.65)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "f71b0e3f-07e8-475d-a463-82d21826219e")
+  )
+  (fp_line
+    (start -1.1 -0.8)
+    (end -1.1 -1.65)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a8988fb5-fdf4-4641-bfa8-5046ea1d8c57")
+  )
+  (fp_line
+    (start -1.1 0)
+    (end -1.3 0)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "6b0e1850-bf69-4495-aeb2-ffba83d9fcff")
+  )
+  (fp_line
+    (start -1.1 0.75)
+    (end -1.1 0)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "2f722ddb-6726-4643-8eb3-a93e9bf4e6e8")
+  )
+  (fp_line
+    (start 1.875 0.75)
+    (end -1.1 0.75)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c457dde0-27d0-4d76-aff2-63f114b9b538")
+  )
+  (fp_line
+    (start 1.875 0.75)
+    (end 4.85 0.75)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "116993f9-bc5c-4a6b-82bb-41de1a955dfd")
+  )
+  (fp_line
+    (start 4.85 -1.65)
+    (end 1.875 -1.65)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "be21d086-44c7-4f35-b67a-9caed9099920")
+  )
+  (fp_line
+    (start 4.85 -0.8)
+    (end 4.85 -1.65)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a595c053-6678-4043-a6ee-d2559a6edf07")
+  )
+  (fp_line
+    (start 4.85 0)
+    (end 5.05 0)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "dec78eed-e674-47c3-b62c-20d093f5ba6b")
+  )
+  (fp_line
+    (start 4.85 0.75)
+    (end 4.85 0)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1165e817-a66c-407f-a951-c2510cc97045")
+  )
+  (fp_line
+    (start 5.05 -0.8)
+    (end 4.85 -0.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "9403ac14-bcee-4b9f-8397-5e63017377f8")
+  )
+  (fp_line
+    (start 5.05 0)
+    (end 5.05 -0.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "eb92b299-2324-4d7d-a418-eaff3d8bf208")
+  )
+  (fp_rect
+    (start -1.61 -2.16)
+    (end 5.36 1.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.SilkS")
+    (uuid "ff857482-48b0-4598-ba8f-19854184c92d")
+  )
+  (fp_line
+    (start -0.5 1.15)
+    (end 0 0.442893)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "59b0d5b3-5502-4c58-aef5-944e9d1d19a1")
+  )
+  (fp_line
+    (start 0 0.442893)
+    (end 0.5 1.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ac193998-bf5f-4c45-b243-ebddcf755b54")
+  )
+  (fp_rect
+    (start -1.5 -2.05)
+    (end 5.25 1.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "1d5f4481-63dd-46be-8b29-e0cd72e2f323")
+  )
+  (fp_text reference "REF**" (at 1.8750 -2.1500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Molex_PicoBlade_53047-0410_1x04_P1.25mm_Vertical" (at 1.8750 2.1500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_PicoBlade_53047-0410_1x04_P1.25mm_Vertical.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

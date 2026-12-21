@@ -1,3 +1,4 @@
 Part ID,Description,Value,Type,Current,Voltage,Case,MFG,MPN,ALT_MFG_1,ALT_MPN_1,Symbol,Footprint,Datasheet,Keywords,Exclude_BOM,Exclude_Board,Notes
-FUSE 1A 63V FAST 1206,FUSE 1A 63V FAST-ACTING 1206,1A,Fast,1A,63V,1206,Littelfuse,0466001.NRHF,,,Device:Fuse,Fuse:Fuse_1206_3216Metric,,fuse fast-acting SMD,0,0,
-FUSE PTC 0.5A 13.2V 1206,PTC RESETTABLE FUSE 0.5A HOLD 13.2V 1206,0.5A,PTC resettable,0.5A hold,13.2V,1206,Bourns,MF-NSMF050-2,,,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,,PTC polyfuse resettable fuse,0,0,
+FUSE 1A 63V FAST 1206,FUSE 1A 63V FAST-ACTING 1206,1A,Fast,1A,63V,1206,Littelfuse,0466001.NRHF,,,Lexa_Symbols:Fuse,Lexa_Footprints:Fuse_1206_3216Metric,,fuse fast-acting SMD,0,0,
+FUSE PTC 0.5A 13.2V 1206,PTC RESETTABLE FUSE 0.5A HOLD 13.2V 1206,0.5A,PTC resettable,0.5A hold,13.2V,1206,Bourns,MF-NSMF050-2,,,Lexa_Symbols:Polyfuse,Lexa_Footprints:Fuse_1206_3216Metric,,PTC polyfuse resettable fuse,0,0,
+FUSE 3A 63V SLOW 1206,FUSE 3A 63V SLOW-BLOW 1206,3A,Slow,3A,63V,1206,Bel Fuse,0685T3000-01,,,Lexa_Symbols:Fuse,Lexa_Footprints:Fuse_1206_3216Metric,https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-c1t-series.pdf,fuse slow-blow time-lag SMD,0,0,C1T series; 50A interrupting; I2t 1.64 A2s

@@ -1,0 +1,47 @@
+(footprint "C_0201_0603Metric"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+  (tags "capacitor")
+  (attr smd)
+  (pad "" smd roundrect (at -0.345 0) (size 0.318 0.36) (layers "F.Paste") (roundrect_rratio 0.25))
+  (pad "" smd roundrect (at 0.345 0) (size 0.318 0.36) (layers "F.Paste") (roundrect_rratio 0.25))
+  (pad "1" smd roundrect (at -0.32 0) (size 0.46 0.4) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at 0.32 0) (size 0.46 0.4) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.25))
+  (fp_rect
+    (start -0.7 -0.35)
+    (end 0.7 0.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "ef5c7f54-40b6-461d-8213-05bd2573e571")
+  )
+  (fp_rect
+    (start -0.3 -0.15)
+    (end 0.3 0.15)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "946a7b6b-8ede-4714-97d0-6bc8dc40b681")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.4500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "C_0201_0603Metric" (at 0.0000 1.4500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

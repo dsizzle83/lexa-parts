@@ -1,0 +1,163 @@
+(footprint "L_Murata_LQH2MCNxxxx02_2.0x1.6mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Inductor, Murata, LQH2MCN_02 series, 1.6x2.0x0.9mm (https://search.murata.co.jp/Ceramy/image/img/P02/JELF243A-0053.pdf)")
+  (tags "chip coil inductor Murata LQH2MC")
+  (attr smd)
+  (pad "1" smd rect (at -0.85 0) (size 0.9 1) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 0.85 0) (size 0.9 1) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_line
+    (start -1.55 -1.05)
+    (end 1.55 -1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "9ab049a7-ad54-41f7-9c13-b6be7198f045")
+  )
+  (fp_line
+    (start -1.55 1.05)
+    (end -1.55 -1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "b5dfa186-d481-447b-b56b-bdcc27db2744")
+  )
+  (fp_line
+    (start 1.55 -1.05)
+    (end 1.55 1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "3e37db1e-7a80-4d9c-aaf0-a768f062e64f")
+  )
+  (fp_line
+    (start 1.55 1.05)
+    (end -1.55 1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "67b0108b-e5de-4378-9b90-0f5c724deb2e")
+  )
+  (fp_line
+    (start -1.11 -0.91)
+    (end 1.11 -0.91)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "cb16d83e-f343-4ade-a723-17d1dcf5a9ea")
+  )
+  (fp_line
+    (start -1.11 -0.7)
+    (end -1.11 -0.91)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c401465a-93b7-4615-9d32-39f1607de745")
+  )
+  (fp_line
+    (start -1.11 0.91)
+    (end -1.11 0.7)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "73c41bcc-6a39-464f-b2ba-bc9745360b69")
+  )
+  (fp_line
+    (start 1.11 -0.7)
+    (end 1.11 -0.91)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ac560e73-bfe5-4b61-b8a2-84e482fab4a2")
+  )
+  (fp_line
+    (start 1.11 0.7)
+    (end 1.11 0.91)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "06d24cef-23c8-4223-a3b7-4d6a2ca3d8a3")
+  )
+  (fp_line
+    (start 1.11 0.91)
+    (end -1.11 0.91)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "aa964c04-086b-421e-bdac-50f3db4cbeb3")
+  )
+  (fp_line
+    (start -1 -0.8)
+    (end 1 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "dbe8cc00-eafe-478e-b356-7d2574d46fa2")
+  )
+  (fp_line
+    (start -1 0.8)
+    (end -1 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "29aebb5a-1188-43f1-a7d6-5549f109b78c")
+  )
+  (fp_line
+    (start 1 -0.8)
+    (end 1 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "37a5b695-f4e1-4953-8ace-66a418a77cc0")
+  )
+  (fp_line
+    (start 1 0.8)
+    (end -1 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "416b16f2-20f9-4672-b07d-22d26f99979c")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.7500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_Murata_LQH2MCNxxxx02_2.0x1.6mm" (at 0.0000 1.7500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Murata_LQH2MCNxxxx02_2.0x1.6mm.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)
