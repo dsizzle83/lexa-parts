@@ -302,7 +302,7 @@
   )
   (fp_text reference "REF**" (at 0.0000 -5.2900 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
   (fp_text value "SMA_Amphenol_901-143_Horizontal" (at 0.0000 5.2900 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
-  (model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_901-143_Horizontal.step"
+  (model "D:/lexa-parts/3dmodels/733910080.stp"
     (offset
       (xyz 0 0 0)
     )
@@ -310,7 +310,7 @@
       (xyz 1 1 1)
     )
     (rotate
-      (xyz 0 0 0)
+      (xyz 0 0 90)
     )
   )
 )

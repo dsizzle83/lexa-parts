@@ -330,15 +330,15 @@
   )
   (fp_text reference "REF**" (at 10.1600 -2.7000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
   (fp_text value "TerminalBlock_CUI_TB007-508-05_1x05_P5.08mm_Horizontal" (at 10.1600 2.7000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
-  (model "${KICAD10_3DMODEL_DIR}/TerminalBlock_CUI.3dshapes/TerminalBlock_CUI_TB007-508-05_1x05_P5.08mm_Horizontal.step"
+  (model "D:/lexa-parts/3dmodels/Same_Sky_TB007-508-05BE.step"
     (offset
-      (xyz 0 0 0)
+      (xyz 5.08 4.9 0)
     )
     (scale
       (xyz 1 1 1)
     )
     (rotate
-      (xyz 0 0 0)
+      (xyz -90 0 90)
     )
   )
 )
