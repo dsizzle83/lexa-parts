@@ -1,6 +1,6 @@
 ---
 name: lexa-parts
-description: Add, find or update parts in the user's Lexa parts library (the lexa-parts GitHub repo at D:\lexa-parts, a KiCad database library). Use when the user asks to add a component or MPN to "my library", "Lexa parts" or "lexa-parts", asks whether a part is in the library, wants an alternate found for a part, or wants a new part category (table) added.
+description: Add, find, create or update parts in the user's Lexa parts library (the lexa-parts GitHub repo at D:\lexa-parts, a KiCad database library with its own Lexa_Symbols / Lexa_Footprints libraries). Use when the user asks to add a component or MPN to "my library", "Lexa parts" or "lexa-parts", asks whether a part is in the library, wants an alternate found, wants a new table, wants a symbol, footprint or 3D model made or fixed, wants a project BOM's parts created, or wants a KiCad design (schematic and PCB) moved onto lexa-parts parts.
 ---
 
 # Lexa parts library
@@ -34,6 +34,8 @@ Create or change symbols/footprints via Konnect only, never by editing the files
 | `symbols/Lexa_Symbols.kicad_sym`, `footprints/Lexa_Footprints.pretty` | Own symbols/footprints (Konnect only). `3dmodels/` is local, not committed. |
 | `database/overlays/alternates.csv` | Extra alternates (Part ID, MFG, MPN, Source, Notes) for any row, incl. generated tables; built into ALT_MFG_2/ALT_MPN_2, ALT_MFG_3/ALT_MPN_3 (max 2 per part). Use for an alternate a project BOM already uses. Only equal-or-better drop-ins. |
 | `tools/place_part.py` | Prints a row's lib_id, footprint, value and fields for placing with Konnect. |
+| `tools/fp_payload.py`, `tools/sym_payload.py` | Build Konnect call lists that copy a stock footprint/symbol, and compare a copy with its source. |
+| `tools/step_info.py` | Reads a STEP model's boxes and pin tips, for setting its offset and rotation. |
 | `tools/check_parts.py` | Checks every row: symbol and footprint exist, pins match pads, no distributor datasheet links. Run before committing. |
 | `tools/catalog.py` | Read-only lookup in the JLCPCB catalog snapshot: `mpn <MPN...>`, `search <words...> [--limit N]`, `info`. |
 | `tools/add_part.py` | Adds one row (to `<TABLE>.extra.csv` for generated tables, else to `<TABLE>.csv`) after checks (table exists, known columns, Part ID and MPN unique; MPN may be empty only with Exclude_BOM=1). `--tables` lists tables and columns. |
@@ -73,7 +75,7 @@ date with `catalog.py info`; refresh through Konnect if it is old, and ask befor
 5. **Build the row** with the section's naming rules below and add it:
    `python tools/add_part.py <TABLE> "Part ID=..." "Description=..." ...` (fill every column).
 6. If the part needs its own symbol or footprint, create it in Lexa_Symbols / Lexa_Footprints
-   through Konnect (`create_symbol`, `create_footprint`), with pin numbers from the datasheet.
+   (see "Creating symbols, footprints and 3D models" below), with pin numbers from the datasheet.
 7. `python tools/check_parts.py <TABLE>` must pass; then `python tools/gen_dbl.py` (if a table
    or class was added) and `python tools/build_db.py`, and confirm the row reads back.
 8. **Commit** locally with a message naming the part. **Ask before pushing**: the repo is public.
@@ -144,11 +146,99 @@ Exclude_Board, Notes`. Class columns, Value conventions and Part ID examples are
 Exclude_BOM=1 for copper-only parts (test pads, NPTH holes, outlines). Write verification
 caveats in Notes.
 
+## What the user wants (their decisions)
+
+- **Everything comes from lexa-parts.** No KiCad standard-library symbol or footprint in a row
+  or a design, no exceptions. Copy a stock item into the Lexa libraries rather than reference it.
+  The format may change (dblib or not) as long as it is version controlled and an AI can place
+  parts from it.
+- **Every part should look right in the 3D viewer.** A footprint without a working model is
+  unfinished.
+- No JLCPCB/LCSC data in KiCad fields, BOMs or datasheet links (LCSC, MPN_Check, ALT_Check stay
+  CSV-only).
+- MPNs a project BOM uses that are drop-ins for an existing row go in
+  `database/overlays/alternates.csv`, not as new rows.
+- The repo is public: **ask before every push**; one "Push it" approves one push.
+
+## Creating symbols, footprints and 3D models
+
+**Copying a stock item:** `python tools/fp_payload.py payload <Lib:Name> out.json` or
+`python tools/sym_payload.py payload <Lib:Name> <NewName> out.json`, make each listed Konnect
+call with its `args` verbatim, then `... compare <source> <copy>` must print `same`. Accepted
+differences: a stacked GND pin taking the first pin's type, and a repeated closing polygon point
+dropped by `set_footprint_graphics`. Large payloads (a 100+ pin part) can go to one subagent
+that passes the args verbatim. Only one writer per library file at a time.
+
+**From a datasheet:** `create_footprint` (pads, body size, package_type), then
+`set_footprint_graphics` for F.Fab / F.SilkS / F.CrtYd, `set_footprint_metadata`,
+`set_footprint_models`. `create_symbol`: reference prefix letters only (`U`, not `U2`); pin
+numbers must equal pad numbers (check_parts checks). Give multi-unit symbols explicit body
+rectangles per unit: an auto-sized body pushes pins off the 2.54 mm grid.
+
+**What Konnect cannot write, and what to do instead:**
+
+| Feature | Workaround |
+|---|---|
+| Hidden pins (stacked GND/power) | Fold them into one pin with a stacked number `[1,7,13]` (sym_payload does this) |
+| Per-pad solder-mask margin | Add an unnumbered `F.Mask`-only roundrect pad per pad, width/height + 2×margin, rratio (r+margin)/min side |
+| Chamfered/custom pads | Plain roundrect; mark pin 1 on silk/fab; note it in the description |
+| Slot (oval) drills, keep-out zones, footprint text | Save the stock footprint from KiCad's own Footprint Editor (below) |
+| Custom symbol fields | Put them on the CSV row instead |
+
+**KiCad Footprint Editor "Save As" (computer use):** start `kicad.exe`, then
+`app_menu Tools > Footprint Editor`. Opening a footprint needs full control (ask with
+`request_full_control`, say why): type the name in the library filter, double-click the
+footprint, click "Save as editable copy", type `Lexa_Footprints` in the dialog's library
+filter, select it, OK. Diff the result against the stock file ignoring `uuid` lines; quit KiCad
+afterwards (it locks the database).
+
+**3D models:**
+- Stock copies keep `${KICAD10_3DMODEL_DIR}/...` paths. Check that the file exists: KiCad
+  references some models it does not ship (SMA_Amphenol_901-143, TB007-508, HRO TYPE-C-31-M-12,
+  nRF9151).
+- Vendor STEP files go in `D:\lexa-parts\3dmodels\` (not committed), referenced by absolute
+  path `D:/lexa-parts/3dmodels/<file>`. The user usually downloads them: vendor CAD downloads
+  often need a login, and downloading needs their OK. Ask for the exact MPN's model.
+- Alignment: `python tools/step_info.py <file> [--below y|z]` gives units, solid boxes,
+  assembly transforms and pin-tip clusters. KiCad shows a model as
+  `T(offset) · Rz(-rz) · Ry(-ry) · Rx(-rx) · p` with Y up the screen, so stored offset y = minus
+  PCB y, and a Y-up STEP needs `rotate x = -90`. Match the model's extents to the F.Fab outline,
+  pin tips to pads and the pin-1 mark to pad 1, before writing the model.
+- Check by rendering the board: `kicad-cli pcb render -o out.png --side top --rotate "-40,0,-30"
+  --perspective --quality high <board>` (placed footprints only pick up a library change after
+  Update Footprints from Library / Update PCB from Schematic).
+
+## Moving a design onto lexa-parts parts
+
+1. Back up the project's `.kicad_sch`, `.kicad_pcb` and `.kicad_pro` first (projects may not
+   be in git). Export a baseline netlist and ERC with kicad-cli.
+2. Per symbol: `place_part.py "<Part ID>"`, then `replace_component(new_lib_id)` and
+   `edit_schematic_component(footprint, value, fields, field_placements hide=true)`.
+   - `replace_component` refuses when a connected pin would vanish or move, or a no-connect
+     flag sits on a pin that disappears. A mounting hole whose pin has a no-connect →
+     `MountingHole_Pad`.
+   - A stock symbol with hidden stacked pins → two steps: create an interim Lexa symbol with
+     every pin separate (sym_payload with stacking off), `replace_component`, then write the
+     folded symbol and `update_symbols_from_library(allow_pin_moves=true)`. Only do this when
+     every "removed" pin is at the stacked pin's coordinates.
+   - Never delete and re-add a symbol: `add_schematic_component` fails on projects that list
+     several top-level sheets (LV_Bell), and the delete also removes no-connect flags.
+3. Verify: export the netlist again; every (ref, pin) must be on the same net as the baseline.
+   ERC counts must not grow. Every lib_id and footprint must be Lexa.
+4. PCB: Konnect has no "Update PCB from Schematic". Use KiCad: `Start-Process kicad.exe
+   <project.kicad_pro>`, `app_menu Tools > PCB Editor`, then `Tools > Update PCB from
+   Schematic…`. Untick Infos to read the actions, click Update PCB, Close, `File > Save`. Check
+   the saved board yourself (the preview once claimed a "Do not place" change that never
+   landed). Then DRC before/after (put the old schematics beside the backup board, or parity
+   checks are skipped), and a 3D render.
+
 ## Rules
 
 - KiCad library files (`.kicad_sym`, `.kicad_mod`, `sym-lib-table`, `fp-lib-table`) change only
-  through Konnect's tools (see the `konnect` skill). The CSVs, scripts and docs in this repo are
-  plain files and are edited normally.
+  through Konnect's tools (see the `konnect` skill), or through KiCad's own editors when Konnect
+  cannot write a feature. Never text-edit them. The CSVs, scripts and docs in this repo are
+  plain files and are edited normally (write CSV rows with the csv module: a comma in an
+  unquoted Notes field shifts the columns).
 - Specs come from the catalog or a datasheet, never from memory. Say where each came from.
 - Never commit `lexa-parts.sqlite` (it is in `.gitignore`).
 - Placed parts do not update when a row changes: tell the user to run

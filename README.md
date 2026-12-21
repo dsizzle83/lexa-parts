@@ -34,6 +34,8 @@ Stackpole alternates, and Yageo 0201/1210 resistors). See `docs/part-conventions
 - `tools/place_part.py` prints what an AI (or script) needs to place a part with Konnect
 - `tools/fp_payload.py`, `tools/sym_payload.py` turn a stock KiCad footprint/symbol into Konnect
   calls (to copy it into the Lexa libraries) and compare a copy with its source
+- `tools/step_info.py` reads a vendor STEP model's bounding boxes and pin tips, to set its offset
+  and rotation on a footprint (vendor models live in the uncommitted `3dmodels/` folder)
 - `docs/part-conventions.md` naming and field rules
 
 ## How the database library works
