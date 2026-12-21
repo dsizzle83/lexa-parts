@@ -141,11 +141,10 @@ def footprint_pads(ref):
 
 
 # Every part uses Lexa_Symbols / Lexa_Footprints. These stock footprints have features
-# Konnect cannot write (slot drills, per-pad mask margins, keep-out zones), so they stay
+# Konnect cannot write (slot drills, copper keep-out zones), so they stay
 # KiCad references until they can be re-created.
 STOCK_FP_ALLOWED = {
     "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
-    "Package_LGA:Nordic_nRF9151-LAxx_LGA-80-33EP_12.1x11.1mm_P0.5mm",
     "Button_Switch_SMD:SW_SPST_SKQG_WithoutStem",
 }
 

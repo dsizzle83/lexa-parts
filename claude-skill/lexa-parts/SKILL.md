@@ -11,7 +11,7 @@ Footprint in `Lexa_Footprints` (the repo's own libraries); the rows carry the BO
 The repo does not use the KiCad standard library. A part that needs a stock symbol/footprint
 gets a copy first: `python tools/fp_payload.py payload <Lib:Name> out.json` /
 `python tools/sym_payload.py payload <Lib:Name> <NewName> out.json`, make the listed Konnect
-calls verbatim, then `... compare <source> <copy>` must print `same`. Only three stock
+calls verbatim, then `... compare <source> <copy>` must print `same`. Only two stock
 footprints Konnect cannot write are allowed (listed in `tools/check_parts.py`).
 Create or change symbols/footprints via Konnect only, never by editing the files.
 
