@@ -41,11 +41,12 @@ Generic parts are rows in a CSV, not separate symbols. Each row points at a symb
 `Lexa_Symbols` (e.g. `Lexa_Symbols:R_US`, `Lexa_Symbols:C`) and a footprint in `Lexa_Footprints`,
 and carries the BOM fields (MFG, MPN, alternates, ratings). The repo does not depend on the
 KiCad standard library: every symbol and footprint the rows use was copied into the Lexa
-libraries (through Konnect) and checked against its source. Two footprints still point at the
-KiCad library because they use features Konnect cannot write (slot drills, copper keep-out
-zones): `USB_C_Receptacle_HRO_TYPE-C-31-M-12`, `SW_SPST_SKQG_WithoutStem`. A per-pad solder
-mask margin can be reproduced with unnumbered `F.Mask`-only aperture pads 2×margin larger than
-the copper pad (done for `Nordic_nRF9151-LAxx_LGA-80-33EP_12.1x11.1mm_P0.5mm`).
+libraries (through Konnect) and checked against its source. Nothing points at the KiCad
+library. Where Konnect cannot write a feature: a per-pad solder mask margin can be reproduced
+with unnumbered `F.Mask`-only aperture pads 2×margin larger than the copper pad (done for
+`Nordic_nRF9151-LAxx_LGA-80-33EP_12.1x11.1mm_P0.5mm`); footprints with slot drills or keep-out
+zones (`USB_C_Receptacle_HRO_TYPE-C-31-M-12`, `SW_SPST_SKQG_WithoutStem`) were saved into
+Lexa_Footprints from KiCad's own Footprint Editor (open the stock footprint, File → Save As).
  Placing a part from `Lexa_Parts` copies those fields onto the schematic.
 The CSVs also hold library-only records (LCSC, MPN_Check, ALT_Check) that are deliberately
 not mapped to KiCad fields, so they never appear on a part or in a BOM.

@@ -140,13 +140,7 @@ def footprint_pads(ref):
     return [c[1] for c in root if isinstance(c, list) and c[:1] == ["pad"]]
 
 
-# Every part uses Lexa_Symbols / Lexa_Footprints. These stock footprints have features
-# Konnect cannot write (slot drills, copper keep-out zones), so they stay
-# KiCad references until they can be re-created.
-STOCK_FP_ALLOWED = {
-    "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
-    "Button_Switch_SMD:SW_SPST_SKQG_WithoutStem",
-}
+# Every part uses Lexa_Symbols / Lexa_Footprints, with no exceptions.
 
 
 def main():
@@ -177,7 +171,7 @@ def main():
                 if not r["Symbol"].startswith("Lexa_Symbols:"):
                     errors.append(f"{where}: symbol {r['Symbol']!r} is not in Lexa_Symbols")
                 fp = r["Footprint"]
-                if fp and not fp.startswith("Lexa_Footprints:") and fp not in STOCK_FP_ALLOWED:
+                if fp and not fp.startswith("Lexa_Footprints:"):
                     errors.append(f"{where}: footprint {fp!r} is not in Lexa_Footprints")
                 ds = r.get("Datasheet", "").lower()
                 if "lcsc" in ds or "jlcpcb" in ds:
